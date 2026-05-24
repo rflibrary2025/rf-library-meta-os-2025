@@ -21,6 +21,8 @@ Thư viện RF ra đời như một phòng tuyến tri thức và công nghệ n
 * **Biến đổi khí hậu:** Đối phó với sự dịch chuyển năng lượng toàn cầu bằng hệ thống hạ tầng xanh và sử dụng module cơ điện tử tái chế.
 * **Đứt gãy về văn hoá:** Chữa lành cuộc khủng hoảng năng lực tự học và tái thiết lập môi trường giáo dục bền vững, thấu cảm và nhân văn.
 
+![Giới thiệu về Thư viện RF](docs/images/rf-library.png)
+
 ---
 
 ## 🧭 Triết Lý Hệ Thống
@@ -56,7 +58,7 @@ Thuật toán hệ thống tự động đối soát và phân bổ tài nguyên
 
 ## 🏛️ Khung Kiến Trúc (Architecture & Submodules)
 
-![Sơ đồ kiến trúc H.E.I và 4 Trụ cột](docs/images/hei-architecture.jpeg)
+![Sơ đồ kiến trúc H.E.I và 4 Trụ cột](docs/images/hei-architecture.png)
 
 Hệ thống được thiết kế theo tư duy mô-đun hóa, sử dụng Git Submodules để quản lý 4 phân hệ độc lập nhưng giao tiếp chặt chẽ, liên tục sinh ra và khuếch đại **8 Lớp Năng lượng Cốt lõi**:
 
@@ -116,7 +118,6 @@ RF-LIBRARY-META-OS/
 └── 📄 README.md                           # Tuyên ngôn tổng quan hiển thị trên Github
 
 ```
-
 ---
 
 ## ⚠️ 6 Nguyên Tắc Vận Hành Lõi (Core Directives)
@@ -130,6 +131,7 @@ Bất kỳ Commit/Pull Request nào làm thay đổi hệ thống đều phải 
 5. **Kháng lỗi Phân tán (Decentralized Resilience):** Hệ thống không được phép có điểm lỗi duy nhất (No Single Point of Failure). Ưu tiên thiết kế kiến trúc Offline-first, đảm bảo mọi trạm/node vận hành đều có khả năng tự xoay sở bằng Trí tuệ cục bộ (Edge AI) và mạng nội bộ ngay cả khi mất kết nối hoàn toàn với hệ thống trung tâm.
 6. **Khóa Kế thừa Tri Thức (ADR Mandate):** Không một tri thức nào được phép đứt gãy. Mọi thay đổi về cấu trúc vật lý hoặc logic cốt lõi bắt buộc phải được lưu vết thông qua tài liệu ADR (Architecture Decision Record) để giải trình rõ tư duy "tại sao chọn phương án này", làm nền tảng chuyển giao cho các thế hệ kỹ sư tương lai.
 
+![Hệ điều hành Đổi mới Thư viện RF](docs/images/innovation-os.png)
 ---
 
 ## 🚀 Hướng Dẫn Khởi Tạo Hệ Sinh Thái
