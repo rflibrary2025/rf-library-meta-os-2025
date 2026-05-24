@@ -33,7 +33,30 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 
 ---
 
+## 💼 Bài Toán Đầu Tư & Tác Động Xã Hội (Investment & Social Impact)
+
+Thư viện RF bẻ gãy định kiến "phi lợi nhuận là đốt tiền tài trợ". Chúng tôi vận hành như một Doanh nghiệp Xã hội công nghệ cao, ứng dụng **Giao thức Sinh tồn 84/16** để tự chủ tài chính:
+
+### 1. Chi phí Đầu tư & Vận hành (CAPEX & OPEX Tối Giản)
+* **Phần cứng tự chủ:** Sử dụng module cơ khí tái chế, bo mạch vi điều khiển (ESP32) và thiết bị viễn trắc nội bộ giúp giảm 70% chi phí đầu tư ban đầu so với việc mua thiết bị công nghiệp nhập khẩu.
+* **Chi phí năng lượng cực thấp:** Áp dụng kiến trúc điện mặt trời hòa lưới (Zero-Battery), thư viện tự bù trừ chi phí điện năng và loại bỏ hoàn toàn gánh nặng bảo trì, thay thế pin lưu trữ định kỳ.
+* **Tối ưu nhân sự:** Hệ thống AI (Local RAG) và "Trí tuệ thích ứng" đóng vai trò là Trợ giảng 24/7, giảm thiểu tối đa chi phí thuê mướn nhân sự vận hành tại các điểm trường vùng sâu.
+
+### 2. Mô hình Doanh thu (Giao thức 84/16)
+Thuật toán hệ thống tự động đối soát và phân bổ tài nguyên:
+* **(84-92)% Khối Thương mại:** Khai thác hạ tầng vào các giờ hành chính để cung cấp khóa học chất lượng cao, đào tạo chứng chỉ công nghiệp (Skill Passport) cho học sinh/sinh viên/kỹ sư có khả năng chi trả.
+* **(8-16)% Khối Cộng đồng:** Toàn bộ lợi nhuận và tài nguyên dư thừa từ khối thương mại được "khóa cứng" và chuyển thẳng vào quỹ đạo duy trì hệ thống Thư viện mở, cung cấp học liệu và thiết bị miễn phí cho thanh thiếu niên có hoàn cảnh khó khăn.
+
+### 3. Chuỗi Giá trị Đa chiều (Ecosystem ROI)
+* **Với Người học:** Xóa bỏ rào cản tài chính. Cung cấp môi trường thực chiến với chuẩn đầu ra công nghiệp, cấp phát Open Badges được công nhận bởi mạng lưới doanh nghiệp đối tác.
+* **Với Cộng đồng:** Đánh thức năng lực tự học, giữ chân nhân tài và luồng dữ liệu công nghệ ngay tại địa phương, không bị chảy máu chất xám.
+* **Với Nhà tài trợ/Đối tác:** Khoản đầu tư CSR (Trách nhiệm xã hội) không bị tiêu sản theo thời gian. Nó được bơm vào một "Động cơ vĩnh cửu", liên tục tự tái tạo dòng tiền để sinh ra các thế hệ kỹ sư chất lượng cao cho chính chuỗi cung ứng của họ.
+
+---
+
 ## 🏛️ Khung Kiến Trúc (Architecture & Submodules)
+
+![Sơ đồ kiến trúc H.E.I và 4 Trụ cột](docs/images/hei-architecture.jpeg)
 
 Hệ thống được thiết kế theo tư duy mô-đun hóa, sử dụng Git Submodules để quản lý 4 phân hệ độc lập nhưng giao tiếp chặt chẽ, liên tục sinh ra và khuếch đại **8 Lớp Năng lượng Cốt lõi**:
 
@@ -52,6 +75,47 @@ Hệ thống được thiết kế theo tư duy mô-đun hóa, sử dụng Git S
 ### 4. 🧠 `submod-intelligence` (Trụ cột Dữ Liệu & AI)
 * **Trí tuệ Thích ứng:** Ứng dụng khái niệm *Mastering AI Agents*. Chạy mô hình Local Edge AI (RAG, NLP) để cá nhân hóa lộ trình mà không phụ thuộc Big Data đám mây.
 * **Học liệu Nhẹ:** Xây dựng LMS tinh gọn, tốc độ cao, giữ toàn vẹn chủ quyền dữ liệu người học.
+
+---
+
+## 📂 Bản Đồ Kiến Trúc (Directory Structure)
+
+Cấu trúc dưới đây mô tả sự ánh xạ 1:1 giữa triết lý hệ thống và mã nguồn vật lý:
+
+```text
+RF-LIBRARY-META-OS/
+│
+├── 📂 docs/                               # ❤️ TRÁI TIM HỆ THỐNG (Lõi Lý Trí & Tư Tưởng)
+│   ├── 📂 01-core-philosophy/             # 🟢 Cấp "nguồn sống": Mô hình H.E.I & 8 Lớp năng lượng
+│   ├── 📂 02-founder-notes/               # 🟢 Bộ lọc đạo đức: Nghệ thuật không nổi giận
+│   ├── 📂 03-business-model/              # 🟢 GIAO THỨC DÒNG TIỀN: Kế hoạch kinh doanh & Tác động xã hội
+│   └── 📂 adrs/                           # 🟢 Lưu vết quyết định (Lý do chọn điện hòa lưới, v.v.)
+│
+├── 📂 submod-humanity/                    # 🧑 TRỤ CỘT 1: CON NGƯỜI (Thực thi 'H' - Humanity)
+│   ├── 📂 mentor-network/                 # 🟢 Tạo ra: [NL Con Người] & [NL Cộng Đồng]
+│   └── 📂 user-experience/                # 🟢 Khuếch đại: [NL Ý Nghĩa] qua giao diện điềm tĩnh
+│
+├── 📂 submod-process/                     # ⚙️ TRỤ CỘT 2: QUY TRÌNH (Thuật toán Sinh tồn)
+│   ├── 📂 tokenomics-rf-points/           # 🟢 Tạo ra: [NL Xúc Tác] qua hệ thống tính điểm tự động
+│   └── 📂 84-16-allocation/               # 🟢 Nuôi dưỡng: [NL Tái Tạo] qua đối soát tài nguyên (Giao thức 84/16)
+│
+├── 📂 submod-engineering/                 # 🔧 TRỤ CỘT 3: CÔNG NGHỆ (Thực thi 'E' - Engineering)
+│   ├── 📂 infrastructure/                 # 🟢 Tạo ra: [NL Hạ Tầng] (Vận hành tối giản)
+│   │   ├── 📂 solar-grid-tied/            # 🟢 Trạm điện mặt trời hòa lưới (Loại bỏ pin lưu trữ)
+│   │   └── 📂 amr-robotics/               # 🟢 Khung gầm cơ khí cáp kéo & Robot điện tự hành
+│   └── 📂 edge-nodes/                     # 🟢 Phần cứng tương tác thực tế (ESP32, Node-RED)
+│
+├── 📂 submod-intelligence/                # 🧠 TRỤ CỘT 4: DỮ LIỆU (Thực thi 'I' - Intelligence)
+│   ├── 📂 data-systems/                   # 🟢 Tạo ra: [NL Dữ Liệu] từ luồng RFID & Telemetry
+│   ├── 📂 cloud-knowledge/                # 🟢 Khuếch đại: [NL Tri Thức] (Hệ thống RAG cục bộ)
+│   └── 📂 adaptive-intelligence/          # 🟢 ĐIỂM NHẤN: Trí Tuệ Thích Ứng (Tự học & tối ưu)
+│       └── 📄 persona_agent.py            # 🟢 AI tự học, vòng ngược lại lấy "Trái tim" làm nhân cách
+│
+├── 📄 .gitmodules                         # Sợi dây liên kết 4 cánh tay (Trụ cột) vào hệ thống
+├── 📄 docker-compose.yml                  # Lệnh đánh thức toàn bộ cơ thể vật lý và logic
+└── 📄 README.md                           # Tuyên ngôn tổng quan hiển thị trên Github
+
+```
 
 ---
 
