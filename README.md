@@ -134,6 +134,22 @@ Bất kỳ Commit/Pull Request nào làm thay đổi hệ thống đều phải 
 6. **Khóa Kế thừa Tri Thức (ADR Mandate):** Không một tri thức nào được phép đứt gãy. Mọi thay đổi về cấu trúc vật lý hoặc logic cốt lõi bắt buộc phải được lưu vết thông qua tài liệu ADR (Architecture Decision Record) để giải trình rõ tư duy "tại sao chọn phương án này", làm nền tảng chuyển giao cho các thế hệ kỹ sư tương lai.
 
 ![Hệ điều hành Đổi mới Thư viện RF](docs/images/innovation-os.png)
+
+---
+
+## 📬 Liên Hệ & Tham Gia Mạng Lưới (Contact & Mentorship)
+
+Hệ sinh thái **Thư viện RF** luôn chào đón sự đồng hành của các kỹ sư, chuyên gia Tự động hóa, AI và các tổ chức tâm huyết với sự nghiệp giáo dục công nghệ cao. Nếu bạn muốn trở thành một phần của hệ thống (Mentor, Chấp sự hỗ trợ) hoặc đề xuất hợp tác tài trợ hạ tầng:
+
+* **Trưởng lão quản trị / Kiến trúc sư trưởng:** Trần Nguyên Hải (RAUR)
+* **Đơn vị công tác / Đào tạo:** Giảng viên STEM - SHTP Training Center
+* **Chuyên môn cốt lõi:** Industrial Robotics, Cyber-Physical Systems (CPS) & Trí tuệ Thích ứng.
+* **Email:** [Nhập địa chỉ email của bạn]
+* **LinkedIn:** [Nhập đường dẫn LinkedIn của bạn]
+* **GitHub Cá nhân:** [Nhập đường dẫn GitHub của bạn]
+
+> *"Đừng chỉ để lại một ngôi sao (Star) cho dự án này. Hãy để lại một dòng code, một ý tưởng, hoặc trở thành một Mentor để kiến tạo một thế hệ khai phóng tiếp theo!"*
+
 ---
 
 ## 🚀 Hướng Dẫn Khởi Tạo Hệ Sinh Thái
@@ -147,3 +163,4 @@ cd rf-library-meta-os
 
 # Khởi chạy Bản sao số (Digital Twin) và hệ thống giả lập
 docker-compose up -d --build
+```
