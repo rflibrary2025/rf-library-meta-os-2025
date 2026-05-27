@@ -39,6 +39,8 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 
 Thư viện RF bẻ gãy định kiến "phi lợi nhuận là đốt tiền tài trợ". Chúng tôi vận hành như một Doanh nghiệp Xã hội công nghệ cao, ứng dụng **Giao thức Sinh tồn 84/16** để tự chủ tài chính:
 
+> **📌 Định luật RF (RF Library Law):** Giao thức 84/16 không sinh ra để tối ưu hóa lợi nhuận tài chính đơn thuần; nó vận hành như một quy luật lãi kép xã hội, nơi công nghệ tự động lùi lại để nhường chỗ cho sự tiến hóa của tri thức. Định luật Moore dự đoán giới hạn của phần cứng máy tính, còn "Định luật RF" sẽ kiến tạo sự khai phóng vô hạn của  con người trong chu kỳ hàng thập kỷ.
+
 ### 1. Chi phí Đầu tư & Vận hành (CAPEX & OPEX Tối Giản)
 * **Phần cứng tự chủ:** Sử dụng module cơ khí tái chế, bo mạch vi điều khiển (ESP32) và thiết bị viễn trắc nội bộ giúp giảm 70% chi phí đầu tư ban đầu so với việc mua thiết bị công nghiệp nhập khẩu.
 * **Chi phí năng lượng cực thấp:** Áp dụng kiến trúc điện mặt trời hòa lưới (Zero-Battery), thư viện tự bù trừ chi phí điện năng và loại bỏ hoàn toàn gánh nặng bảo trì, thay thế pin lưu trữ định kỳ.
