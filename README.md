@@ -25,6 +25,28 @@ Thư viện RF ra đời như một phòng tuyến tri thức và công nghệ n
 
 ---
 
+## 🏷️ Chính Danh Hệ Thống (The True Identity)
+
+> *"Danh không chính, thì ngôn không thuận; ngôn không thuận, thì việc không thành."* — Khổng Tử.
+
+Nếu không định nghĩa chính xác RF Library là gì, mọi dòng code, mọi bo mạch cơ điện tử hay mọi thuật toán đối soát đều dễ dàng trở nên vô nghĩa hoặc bị bóp méo bởi thời gian. Thư viện RF (RFL) không phải là một "thư viện" truyền thống nơi xếp sách chờ người đến đọc, cũng không phải một "dự án từ thiện" chờ đợi sự ban phát. 
+
+Chính danh của RFL được xác lập kiên định trên 3 chiều không gian:
+
+1. **Về mặt Triết học & Sứ mệnh: Một Cỗ Máy Truyền Thừa Di Sản**
+   * **Định danh:** Ngân hàng Tri thức và Trí tuệ Liên thế hệ (Intergenerational Knowledge Bank - IKB).
+   * RFL không lưu trữ giấy mực; nó lưu trữ Ký ức, Trí tuệ và Hy vọng. RFL là lăng kính hội tụ, nơi "Tri thức ẩn" (Tacit Knowledge) của thế hệ đi trước được mã hóa, bảo tồn và chuyển giao. Công nghệ tại đây chỉ phục vụ một mục đích duy nhất: Khai phóng và đánh thức năng lực tự chủ của con người.
+2. **Về mặt Hình thái Vật lý: Một Hệ Sinh Thái Sống (Meta-OS)**
+   * **Định danh:** Hệ thống Cyber-Physical System (CPS) vận hành dưới dạng Meta-Repository.
+   * RFL không phải là một khối container vô tri. Nó là một thực thể sống tích hợp 3 trụ cột **H.E.I** (Humanity - Engineering - Intelligence). Nó hô hấp bằng năng lượng mặt trời hòa lưới, suy nghĩ bằng Local Edge AI, phản xạ bằng các cơ cấu an toàn cơ điện tử, và giao tiếp bằng ngôn ngữ của bản sắc dân tộc.
+3. **Về mặt Vận hành & Sinh tồn: Một Động Cơ Xã Hội Lãi Kép**
+   * **Định danh:** Doanh nghiệp Xã hội Công nghệ cao vận hành bằng Giao thức 84/16.
+   * RFL là một thực thể kiêu hãnh, tự chủ sinh tồn. Bằng cách áp dụng hằng số 84/16 (dùng 84% năng lực thương mại để tự nuôi sống, đóng băng 16% để vô điều kiện phục vụ cộng đồng), RFL trở thành một "động cơ vĩnh cửu" liên tục tạo ra Lợi tức Xã hội (Social ROI) xuyên thập kỷ.
+
+> **Chính danh tối thượng:** *"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."*
+
+---
+
 ## 🧭 Triết Lý Hệ Thống
 Hệ thống này không chỉ là các khối container kim loại và vi mạch. Nó được vận hành dựa trên **Mô hình H.E.I**:
 *   **Humanity (Con người):** Trung tâm của hệ thống, vận hành bằng sự tự chủ và nghệ thuật không nổi giận.
