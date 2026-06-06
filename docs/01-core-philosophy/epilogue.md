@@ -17,3 +17,5 @@ Nếu bạn đang đọc những dòng này — dù bạn là một đứa trẻ
 Bạn đang tiếp nhận, và đang truyền đi một đốm lửa. 
 
 Hãy giữ cho nó cháy. Âm thầm, nhưng không bao giờ lụi tàn...
+
+![Những Đốm Lửa Khai Phóng](../images/epilogue.png)

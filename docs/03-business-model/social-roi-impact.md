@@ -1,10 +1,8 @@
 # Đo Lường Tác Động Xã Hội & Lợi Tức Hệ Sinh Thái (Social ROI)
 
-> *"Mọi hệ thống kinh tế truyền thống đều đi đến điểm trần vật lý của tài nguyên. Định luật RF ra đời để phá vỡ giới hạn đó bằng cơ chế tự tái tạo nguồn lực liên thế hệ. Định luật Moore dự đoán giới hạn của phần cứng máy tính, còn Định luật RF kiến tạo sự vô hạn của sự khai phóng con người."*
+> *"Mọi hệ thống kinh tế truyền thống đều đi đến điểm trần vật lý của tài nguyên. Định luật RF ra đời để phá vỡ giới hạn đó bằng cơ chế tự tái tạo nguồn lực liên thế hệ. Định luật Moore dự đoán giới hạn của phần cứng máy tính, còn Định luật RF kiến tạo sự khai phóng vô hạn của con người."*
 
-<p align="center">
-  <img src="../images/rf-library-law.png" alt="Sơ đồ Topology: Định luật RF (RF Library Law)" width="100%">
-</p>
+![Định luật RF (RF Library Law)](../images/rf-library-law.png)
 
 ---
 

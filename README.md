@@ -80,8 +80,8 @@ Thư viện RF bẻ gãy định kiến "phi lợi nhuận là đốt tiền tà
 
 ### 2. Mô hình Doanh thu (Giao thức 84/16)
 Thuật toán hệ thống tự động đối soát và phân bổ tài nguyên:
-* **(84-92)% Khối Thương mại:** Khai thác hạ tầng vào các giờ hành chính để cung cấp khóa học chất lượng cao, đào tạo chứng chỉ công nghiệp (Skill Passport) cho học sinh/sinh viên/kỹ sư có khả năng chi trả.
-* **(08-16)% Khối Cộng đồng:** Toàn bộ lợi nhuận và tài nguyên dư thừa từ khối thương mại được "khóa cứng" và chuyển thẳng vào quỹ đạo duy trì hệ thống Thư viện mở, cung cấp học liệu và thiết bị miễn phí cho thanh thiếu niên có hoàn cảnh khó khăn.
+* **84% (84-92)Khối Thương mại:** Khai thác hạ tầng vào các giờ hành chính để cung cấp khóa học chất lượng cao, đào tạo chứng chỉ công nghiệp (Skill Passport) cho học sinh/sinh viên/kỹ sư có khả năng chi trả.
+* **16% (08-16) Khối Cộng đồng:** Toàn bộ lợi nhuận và tài nguyên dư thừa từ khối thương mại được "khóa cứng" và chuyển thẳng vào quỹ đạo duy trì hệ thống Thư viện mở, cung cấp học liệu và thiết bị miễn phí cho thanh thiếu niên có hoàn cảnh khó khăn.
 
 ### 3. Chuỗi Giá trị Đa chiều (Ecosystem ROI)
 * **Với Người học:** Xóa bỏ rào cản tài chính. Cung cấp môi trường thực chiến với chuẩn đầu ra công nghiệp, cấp phát Open Badges được công nhận bởi mạng lưới doanh nghiệp đối tác.
@@ -187,8 +187,8 @@ AI tồn tại để hỗ trợ con người, không thay thế phẩm giá con 
 **4. Giao thức Sinh tồn (The 84/16 Law)**
 
 Mọi nguồn lực hữu hạn phải được phân bổ có trách nhiệm thông qua thuật toán đối soát tự động, loại bỏ hoàn toàn sự can thiệp cảm tính. Hệ thống duy trì hằng số tỷ lệ cứng:
-* **(84-92)%** ngân sách/tài nguyên tập trung cho vận hành, phát triển thương mại và tái tạo hạ tầng.
-* **(08-16)%** nguồn lực được đóng băng và bảo vệ tuyệt đối làm quỹ dự phòng cho sứ mệnh cộng đồng phi lợi nhuận.
+* **84% (84-92)** ngân sách/tài nguyên tập trung cho vận hành, phát triển thương mại và tái tạo hạ tầng.
+* **16% (08-16%)** nguồn lực được đóng băng và bảo vệ tuyệt đối làm quỹ dự phòng cho sứ mệnh cộng đồng phi lợi nhuận.
 > Nguyên tắc quyết định: **Không hy sinh tương lai cộng đồng cho lợi ích ngắn hạn. Định luật RF là người gác cổng cuối cùng.**
 
 **5. Kháng lỗi Phân tán (Decentralized Resilience)**
@@ -243,7 +243,7 @@ Thư viện RF không sử dụng các giấy phép mở ngây thơ (như MIT ha
 * 🔧 **Thiết Kế Cơ Điện Tử & Hạ Tầng (`submod-engineering`):** Áp dụng **[CERN-OHL-S v2.0]**. Là phiên bản GPL dành riêng cho phần cứng. Mọi cải tiến về bản vẽ mạch in (Edge Nodes) hoặc thiết kế khung gầm robot tự hành (AMR) phái sinh từ dự án này bắt buộc phải được chia sẻ lại với cùng mức độ tự do.
 * 📖 **Triết Lý, Lõi Lý Trí & Tài Liệu (`docs/`):** Áp dụng **[CC BY-SA 4.0]**. Bất kỳ ai trích dẫn **"Mô hình H.E.I"**, **"Định luật RF"** hoặc sử dụng tài liệu học thuật đều phải ghi rõ nguồn gốc tác giả và phát hành phái sinh dưới cùng giấy phép này.
 
-> *Luật chơi rất rõ ràng: **Bạn có quyền lấy tri thức của chúng tôi để kiếm tiền ở khối 84% của bạn, nhưng bắt buộc bạn phải trả lại sự tiến hóa tri thức đó để chúng tôi tiếp tục nuôi dưỡng khối 16% của cộng đồng.**
+> *Luật chơi rất rõ ràng: **Bạn có quyền lấy tri thức của chúng tôi để kiếm tiền ở khối 84% của bạn, nhưng bắt buộc bạn phải trả lại sự tiến hóa tri thức đó để chúng tôi tiếp tục nuôi dưỡng khối 16% của cộng đồng.***
 
 ---
 
