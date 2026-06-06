@@ -42,13 +42,32 @@ Legacy (Di sản): Những giá trị cốt lõi, công trình (như Giao thức
 
 ```
 ---
+**Kiến trúc DIKW-L** là một cấu trúc phân cấp tri thức được mở rộng từ tháp DIKW truyền thống (Data - Information - Knowledge - Wisdom), với việc bổ sung thêm tầng cao nhất là Legacy (Di sản).
+
+Trong hệ sinh thái Ngân hàng Tri thức Liên thế hệ (IKB) của Thư viện RF, kiến trúc này định nghĩa cách thức hệ thống chuyển hóa dữ liệu thô thành những giá trị trường tồn để truyền lại cho các thế hệ sau.
+
+Cấu trúc chi tiết của tháp DIKW-L bao gồm 5 tầng từ thấp lên cao:
+
+1. **Data (Dữ liệu thô):** Dữ liệu cơ bản, chưa qua xử lý, bao gồm số liệu từ cảm biến, nhật ký truy cập (log RFID), hình ảnh, video và âm thanh.
+
+2. **Information (Thông tin):** Dữ liệu đã được gán ngữ cảnh và cấu trúc hóa, chẳng hạn như các báo cáo viễn trắc, tài liệu hướng dẫn thiết bị, giáo trình thô và thư viện mã nguồn.
+
+3. **Knowledge (Tri thức):** Thông tin được chuyển hóa thành năng lực thực hành có thể áp dụng và học tập. Tầng này bao gồm các phương pháp giải quyết vấn đề, quy trình vận hành tiêu chuẩn (SOP), hay các mô hình kiến trúc công nghệ.
+
+4. **Wisdom (Trí tuệ):** Sự đúc kết sâu sắc từ trải nghiệm thực tiễn. Nó bao gồm những bài học từ sự thất bại, triết lý vận hành (ví dụ: nghệ thuật không nổi giận), bí quyết nghề nghiệp (tri thức ẩn) và trực giác chuyên môn của các chuyên gia, người hướng dẫn.
+
+5. **Legacy (Di sản):** Tầng cao nhất và là mục đích tối thượng của hệ thống. Di sản bao gồm những giá trị cốt lõi, tinh thần khai phóng, ý chí sinh tồn và các công trình mang tính nền tảng (như các định luật hay giao thức phân bổ tài nguyên) mà một thế hệ để lại, trở thành bệ phóng vững chắc cho sự phát triển của thế hệ kế tiếp.
+
+Sự khác biệt cốt lõi của DIKW-L so với các hệ thống lưu trữ thông thường là nó không dừng lại ở việc dạy kỹ năng (Knowledge/Wisdom), mà hướng tới việc kiến tạo một "cỗ máy thời gian" bảo tồn và truyền thừa tinh thần, khát vọng của cả một cộng đồng.
+
+---
 🗃️ Các Loại Tài Sản Tri Thức (Knowledge Assets)
 
-1. Explicit Knowledge (Tri thức hiện): Dễ dàng số hóa. Bao gồm sách, giáo trình chuẩn công nghiệp, tiêu chuẩn bản vẽ (CERN-OHL-S), mã nguồn mở (AGPLv3).
+1. **Explicit Knowledge (Tri thức hiện):** Dễ dàng số hóa. Bao gồm sách, giáo trình chuẩn công nghiệp, tiêu chuẩn bản vẽ (CERN-OHL-S), mã nguồn mở (AGPLv3).
 
-2. Tacit Knowledge (Tri thức ẩn): Khó số hóa, nằm trong não bộ con người. Bao gồm kinh nghiệm gỡ lỗi hệ thống, bí quyết nghề nghiệp, bài học thất bại, và trực giác chuyên môn.
+2. **Tacit Knowledge (Tri thức ẩn):** Khó số hóa, nằm trong não bộ con người. Bao gồm kinh nghiệm gỡ lỗi hệ thống, bí quyết nghề nghiệp, bài học thất bại, và trực giác chuyên môn.
 
-3. Collective Intelligence (Trí tuệ cộng đồng): Sức mạnh tổng hòa. Bao gồm các dự án mã nguồn mở của học viên, sơ đồ tư duy tập thể, và văn hóa hỗ trợ lẫn nhau sinh ra từ hệ thống RF Points.
+3. **Collective Intelligence (Trí tuệ cộng đồng):** Sức mạnh tổng hòa. Bao gồm các dự án mã nguồn mở của học viên, sơ đồ tư duy tập thể, và văn hóa hỗ trợ lẫn nhau sinh ra từ hệ thống RF Points.
 
 ---
 🗄️ Mô hình Dữ liệu Trí tuệ (Wisdom Repository Data Model)
