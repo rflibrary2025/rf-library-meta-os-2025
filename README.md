@@ -31,7 +31,16 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 *   **Engineering (Công nghệ):** Hạ tầng vật lý tối giản, an toàn và bền bỉ.
 *   **Intelligence (Trí tuệ):** Trí tuệ thích ứng (Adaptive Intelligence) giúp hệ thống tự tối ưu và tiến hóa.
 
-📖 **Đọc thêm bản đầy đủ:** [Sách trắng & Tuyên ngôn](docs/00-white-paper/) | [Kiến trúc 8 Lớp Năng Lượng](docs/01-core-philosophy/8_core_energies_architecture.md)
+> 📖 **Đọc thêm các Văn kiện Cốt lõi (Sách Trắng):**
+> * [Sách trắng & Tuyên ngôn tổng quan](docs/00-white-paper/rf-library-white-paper.pdf)
+> * [Tuyên Ngôn Mô Hình H.E.I](docs/01-core-philosophy/hei-model-manifesto.md)
+> * [Kiến trúc 8 Lớp Năng Lượng](docs/01-core-philosophy/8-core-energies.md)
+> * [Ngân Hàng Tri Thức Liên Thế Hệ (IKB) & Tháp DIKW-L](docs/01-core-philosophy/ikb-legacy-architecture.md)
+> * [Hệ Miễn Dịch Đạo Đức & Quy Tắc Sinh Tồn](docs/02-founder-notes/ethical-immune-system.md)
+> * [Định Luật RF & Lợi Tức Hệ Sinh Thái (Social ROI)](docs/03-business-model/social-roi-impact.md)
+> * [Bảng Dự Toán Khung CAPEX & OPEX](docs/03-business-model/capex-opex-estimation.md)
+> * [Di Sản Mã Nguồn Mở: Lịch Sử Linux](docs/01-core-philosophy/open-source-heritage.md)
+> * [Lời Bạt: Những Đốm Lửa Khai Phóng](docs/01-core-philosophy/epilogue.md)
 
 ---
 
@@ -49,7 +58,7 @@ Thư viện RF bẻ gãy định kiến "phi lợi nhuận là đốt tiền tà
 ### 2. Mô hình Doanh thu (Giao thức 84/16)
 Thuật toán hệ thống tự động đối soát và phân bổ tài nguyên:
 * **(84-92)% Khối Thương mại:** Khai thác hạ tầng vào các giờ hành chính để cung cấp khóa học chất lượng cao, đào tạo chứng chỉ công nghiệp (Skill Passport) cho học sinh/sinh viên/kỹ sư có khả năng chi trả.
-* **(8-16)% Khối Cộng đồng:** Toàn bộ lợi nhuận và tài nguyên dư thừa từ khối thương mại được "khóa cứng" và chuyển thẳng vào quỹ đạo duy trì hệ thống Thư viện mở, cung cấp học liệu và thiết bị miễn phí cho thanh thiếu niên có hoàn cảnh khó khăn.
+* **(08-16)% Khối Cộng đồng:** Toàn bộ lợi nhuận và tài nguyên dư thừa từ khối thương mại được "khóa cứng" và chuyển thẳng vào quỹ đạo duy trì hệ thống Thư viện mở, cung cấp học liệu và thiết bị miễn phí cho thanh thiếu niên có hoàn cảnh khó khăn.
 
 ### 3. Chuỗi Giá trị Đa chiều (Ecosystem ROI)
 * **Với Người học:** Xóa bỏ rào cản tài chính. Cung cấp môi trường thực chiến với chuẩn đầu ra công nghiệp, cấp phát Open Badges được công nhận bởi mạng lưới doanh nghiệp đối tác.
@@ -122,18 +131,96 @@ RF-LIBRARY-META-OS/
 ```
 ---
 
-## ⚠️ 6 Nguyên Tắc Vận Hành Lõi (Core Directives)
+## ⚠️ 10 Nguyên Tắc Vận Hành Lõi (Core Directives)
 
-Bất kỳ Commit/Pull Request nào làm thay đổi hệ thống đều phải tuân thủ nghiêm ngặt "Hiến pháp" sau đây:
+> Điều 0 – Tuyên ngôn: **"Công nghệ phải tối giản để bền vững; an toàn để đáng tin cậy; minh bạch để kế thừa; nhân văn để khai phóng con người và tôn trọng tự nhiên để có tương lai."**
 
-1. **Hạ tầng Tối giản (Minimalist Infrastructure):** Công nghệ phải là đòn bẩy, không phải gánh nặng. Mọi thiết kế phần cứng hoặc năng lượng phải ưu tiên các giải pháp loại bỏ chi phí ẩn và giảm thiểu tối đa gánh nặng bảo trì (Ví dụ: Dùng phần mềm tự động điều phối tải để né giờ cao điểm thay vì phụ thuộc vào các hệ thống lưu trữ/pin đắt đỏ, phức tạp).
-2. **Cơ điện tử An toàn (Safe Mechatronics):** Tự động hóa phải đi kèm với khả năng kiểm soát tuyệt đối. Đối với các hệ thống vật lý mang tính rủi ro, phải luôn giữ lại các cơ chế cơ học/thủ công nguyên bản làm chốt chặn an toàn (chống nhiễu), và chỉ áp dụng tự động hóa toàn diện (Autonomous) ở những phân hệ truyền động đã được kiểm chứng.
-3. **Lõi Đạo Đức AI (AI Ethical Core):** Trí tuệ nhân tạo phải mang dấu ấn nhân văn của dự án. Mọi Tác tử AI (AI Agents) không được tự do tạo sinh phản hồi, mà phải bị kiểm soát chặt chẽ bởi bộ định tuyến giá trị cốt lõi (như sự điềm tĩnh, thấu cảm, khai phóng) để đảm bảo công nghệ luôn tôn trọng và phục vụ con người.
-4. **Giao thức Sinh tồn (The 84/16 Law):** Mọi tài nguyên hữu hạn sinh ra trong hệ sinh thái (tài chính, năng lượng, băng thông, không gian) đều phải tuân thủ tỷ lệ phân bổ nghiêm ngặt: (84-92)% tập trung cho việc duy trì vận hành và tái tạo nguồn lực, (8-16)% được đóng băng và bảo vệ tuyệt đối dành riêng cho phúc lợi cộng đồng phi lợi nhuận.
-5. **Kháng lỗi Phân tán (Decentralized Resilience):** Hệ thống không được phép có điểm lỗi duy nhất (No Single Point of Failure). Ưu tiên thiết kế kiến trúc Offline-first, đảm bảo mọi trạm/node vận hành đều có khả năng tự xoay sở bằng Trí tuệ cục bộ (Edge AI) và mạng nội bộ ngay cả khi mất kết nối hoàn toàn với hệ thống trung tâm.
-6. **Khóa Kế thừa Tri Thức (ADR Mandate):** Không một tri thức nào được phép đứt gãy. Mọi thay đổi về cấu trúc vật lý hoặc logic cốt lõi bắt buộc phải được lưu vết thông qua tài liệu ADR (Architecture Decision Record) để giải trình rõ tư duy "tại sao chọn phương án này", làm nền tảng chuyển giao cho các thế hệ kỹ sư tương lai.
+Mọi thay đổi đối với hệ thống, dù ở cấp độ phần cứng, phần mềm, dữ liệu hay quy trình vận hành, đều phải tuân thủ nghiêm ngặt **"Hiến pháp"** sau:
 
-![Hệ điều hành Đổi mới Thư viện RF](docs/images/innovation-os.png)
+**1. Hạ tầng Tối giản (Minimalist Infrastructure)**
+
+Công nghệ phải là đòn bẩy, không phải gánh nặng. Mọi thiết kế hạ tầng phải ưu tiên:
+* Tổng chi phí sở hữu (TCO) thấp trong toàn bộ vòng đời.
+* Giảm thiểu chi phí bảo trì và vận hành, tận dụng tối đa tài nguyên hiện có.
+* Tránh phụ thuộc vào các thành phần phức tạp nếu có giải pháp đơn giản hơn đạt cùng mục tiêu.
+> Nguyên tắc quyết định: **Giải pháp đơn giản nhất có thể vận hành bền vững luôn được ưu tiên.**
+
+**2. Cơ điện tử An toàn (Safe Mechatronics)**
+
+Tự động hóa phải luôn đi kèm khả năng kiểm soát. Đối với mọi hệ thống vật lý:
+* Phải có cơ chế dừng khẩn cấp (Emergency Stop) và khả năng vận hành thủ công (Manual Override). 
+* Không triển khai tự động hóa hoàn toàn nếu chưa được kiểm chứng đầy đủ. Việc phát triển tự hành (Autonomous) chỉ được áp dụng trên các nền tảng động cơ điện; các hệ thống động cơ xăng bắt buộc phải duy trì kiểm soát thủ công (qua cáp truyền).
+* Phải có trạng thái an toàn khi lỗi (Fail Safe State).
+> Nguyên tắc quyết định: **Không có an toàn thì không có tự động hóa.**
+
+**3. Lõi Đạo Đức AI (AI Ethical Core)**
+
+AI tồn tại để hỗ trợ con người, không thay thế phẩm giá con người. Mọi tác tử AI phải:
+* Tôn trọng quyền tự quyết của người dùng, minh bạch về nguồn tri thức và giới hạn hiểu biết.
+* Khuyến khích tư duy phản biện, tránh thao túng cảm xúc hoặc hành vi.
+* KHÔNG ĐƯỢC: Cố ý tạo thông tin sai lệch, gây phụ thuộc tâm lý, phân biệt đối xử, hoặc ưu tiên lợi ích hệ thống hơn lợi ích con người.
+> Nguyên tắc quyết định: **AI phải phục vụ sự khai phóng con người.**
+
+**4. Giao thức Sinh tồn (The 84/16 Law)**
+
+Mọi nguồn lực hữu hạn phải được phân bổ có trách nhiệm thông qua thuật toán đối soát tự động, loại bỏ hoàn toàn sự can thiệp cảm tính. Hệ thống duy trì hằng số tỷ lệ cứng:
+* **(84-92)%** ngân sách/tài nguyên tập trung cho vận hành, phát triển thương mại và tái tạo hạ tầng.
+* **(08-16)%** nguồn lực được đóng băng và bảo vệ tuyệt đối làm quỹ dự phòng cho sứ mệnh cộng đồng phi lợi nhuận.
+> Nguyên tắc quyết định: **Không hy sinh tương lai cộng đồng cho lợi ích ngắn hạn. Định luật RF là người gác cổng cuối cùng.**
+
+**5. Kháng lỗi Phân tán (Decentralized Resilience)**
+
+Không được tồn tại điểm lỗi duy nhất (Single Point of Failure). Mọi kiến trúc phải hướng tới:
+* Offline-first và khả năng vận hành cục bộ.
+* Dự phòng dữ liệu và khả năng phục hồi sau sự cố.
+> Nguyên tắc quyết định: **Hệ thống phải tiếp tục phục vụ ngay cả khi kết nối bị mất.**
+
+**6. Khóa Kế thừa Tri thức (ADR Mandate)**
+
+Tri thức là tài sản lâu dài của cộng đồng. Mọi thay đổi cốt lõi (như thiết kế robot-PLC giao tiếp song song hay thay đổi kiến trúc RAG) phải được giải trình bằng ADR (Architecture Decision Record) bao gồm: Vấn đề là gì? Các phương án đã cân nhắc? Vì sao chọn phương án hiện tại? Hệ quả dài hạn là gì?
+> Nguyên tắc quyết định: **Không ADR, không Merge.**
+
+**7. Bảo vệ Bản sắc Văn hóa (Cultural Identity Mandate)**
+
+Ngôn ngữ là phương tiện bảo tồn và truyền thừa tri thức. Do đó:
+* Toàn bộ tài liệu nội bộ, ghi chú mã nguồn (comments) và lịch sử commit sử dụng tiếng Việt làm ngôn ngữ gốc.
+* Các API, biến, giao thức và tài liệu công khai có thể song ngữ.
+* ADR và tài liệu vận hành phải có khả năng tiếp cận dễ dàng với thế hệ kỹ sư trẻ Việt Nam.
+> Nguyên tắc quyết định: **Hội nhập toàn cầu nhưng không đánh mất nền tảng tư duy bản địa.**
+
+**8. Thiết kế Vị Nhân & Vị Sinh (Human-and-Bio-Centric Design)**
+
+Công nghệ chỉ thành công khi đồng thời tạo giá trị cho: Con người, Cộng đồng, và Tự nhiên.
+* Mọi giải pháp phải hạn chế: Rác thải điện tử, tiêu hao tài nguyên không cần thiết, cô lập con người khỏi đời sống thực.
+> Nguyên tắc quyết định: **Không đánh đổi con người và môi trường để lấy hiệu quả ngắn hạn.**
+
+**9. Chủ quyền Tri thức & Dữ liệu (Knowledge and Data Sovereignty)**
+
+Người học là chủ sở hữu dữ liệu của chính mình. Hệ thống phải:
+* Cho phép xuất và di chuyển dữ liệu (Learning Flow, Open Badges).
+* Hạn chế khóa người dùng vào nền tảng, ưu tiên tiêu chuẩn mở khi khả thi.
+> Nguyên tắc quyết định: **Dữ liệu phục vụ con người, không phải ngược lại.**
+
+**10. Khai phóng thay vì Phụ thuộc (Empowerment over Dependency)**
+
+Công nghệ chỉ thành công khi làm tăng năng lực tự chủ và sáng tạo của con người.
+* Mục tiêu cuối cùng của công nghệ là làm con người mạnh hơn. Hệ thống phải khuyến khích tự học, sáng tạo, chia sẻ tri thức và năng lực giải quyết vấn đề thực tế. 
+* Mọi tính năng phải được đánh giá dựa trên câu hỏi: *Sau khi sử dụng hệ thống, người dùng có trở nên tự chủ hơn không?* Nếu câu trả lời là không, tính năng đó bị phủ quyết.
+> Nguyên tắc quyết định: **"Thành công lớn nhất của hệ thống là khi người dùng không còn phụ thuộc vào nó."**
+
+![10 Nguyên Tắc Vận Hành Lõi](docs/images/10-core-directives.png)
+
+---
+
+## ⚖️ Tấm Khiên Pháp Lý: Kiến Trúc Giấy Phép Đa Tầng
+
+Thư viện RF không sử dụng các giấy phép mở ngây thơ (như MIT hay Apache). Để bảo vệ **Hệ Miễn Dịch Đạo Đức** và đảm bảo **Giao thức Sinh tồn 84/16** không bị các thực thể thương mại chiếm đoạt chất xám mà không đóng góp lại, toàn bộ RF Library Meta-OS được bảo vệ nghiêm ngặt bởi **Kiến trúc Giấy phép Đa tầng (Strong Copyleft)**:
+
+* 🧠 **Lõi Phần Mềm & Trí Tuệ Nhân Tạo (`submod-process`, `submod-intelligence`):** Áp dụng **[GNU AGPL v3.0]**. Bít hoàn toàn "lỗ hổng Đám mây". Bất kỳ ai sửa đổi mã nguồn hoặc sử dụng nền tảng AI Agent của chúng tôi cung cấp dịch vụ qua mạng đều bắt buộc phải mở toàn bộ mã nguồn phái sinh của họ cho cộng đồng.
+* 🔧 **Thiết Kế Cơ Điện Tử & Hạ Tầng (`submod-engineering`):** Áp dụng **[CERN-OHL-S v2.0]**. Là phiên bản GPL dành riêng cho phần cứng. Mọi cải tiến về bản vẽ mạch in (Edge Nodes) hoặc thiết kế khung gầm robot tự hành (AMR) phái sinh từ dự án này bắt buộc phải được chia sẻ lại với cùng mức độ tự do.
+* 📖 **Triết Lý, Lõi Lý Trí & Tài Liệu (`docs/`):** Áp dụng **[CC BY-SA 4.0]**. Bất kỳ ai trích dẫn **"Mô hình H.E.I"**, **"Định luật RF"** hoặc sử dụng tài liệu học thuật đều phải ghi rõ nguồn gốc tác giả và phát hành phái sinh dưới cùng giấy phép này.
+
+> *Luật chơi rất rõ ràng: **Bạn có quyền lấy tri thức của chúng tôi để kiếm tiền ở khối 84% của bạn, nhưng bắt buộc bạn phải trả lại sự tiến hóa tri thức đó để chúng tôi tiếp tục nuôi dưỡng khối 16% của cộng đồng.**
 
 ---
 
@@ -149,6 +236,8 @@ Hệ sinh thái **Thư viện RF** luôn chào đón sự đồng hành của c�
 * **GitHub Cá nhân:** [Nhập đường dẫn GitHub của bạn]
 
 > *"Đừng chỉ để lại một ngôi sao (Star) cho dự án này. Hãy để lại một dòng code, một ý tưởng, hoặc trở thành một Mentor để kiến tạo một thế hệ khai phóng tiếp theo!"*
+
+![Hệ điều hành Đổi mới Thư viện RF](docs/images/innovation-os.png)
 
 ---
 
