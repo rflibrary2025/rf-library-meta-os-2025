@@ -59,10 +59,10 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 > * [Kiến trúc 8 Lớp Năng Lượng](docs/01-core-philosophy/8-core-energies.md)
 > * [Tuyên Ngôn IKB (Lời Thề Truyền Thừa)](docs/01-core-philosophy/ikb-manifesto.md)
 > * [Ngân Hàng Tri Thức Liên Thế Hệ (IKB) & Tháp DIKW-L](docs/01-core-philosophy/ikb-legacy-architecture.md)
+> * [Di Sản Mã Nguồn Mở: Lịch Sử Linux](docs/01-core-philosophy/open-source-heritage.md)
 > * [Hệ Miễn Dịch Đạo Đức & Quy Tắc Sinh Tồn](docs/02-founder-notes/ethical-immune-system.md)
 > * [Định Luật RF & Lợi Tức Hệ Sinh Thái (Social ROI)](docs/03-business-model/social-roi-impact.md)
 > * [Bảng Dự Toán Khung CAPEX & OPEX](docs/03-business-model/capex-opex-estimation.md)
-> * [Di Sản Mã Nguồn Mở: Lịch Sử Linux](docs/01-core-philosophy/open-source-heritage.md)
 > * [Lời Bạt: Những Đốm Lửa Khai Phóng](docs/01-core-philosophy/epilogue.md)
 
 ---
