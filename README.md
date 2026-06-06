@@ -254,9 +254,9 @@ Hệ sinh thái **Thư viện RF** luôn chào đón sự đồng hành của c�
 * **Trưởng lão quản trị / Kiến trúc sư trưởng:** Trần Nguyên Hải (RAUR)
 * **Đơn vị công tác / Đào tạo:** Giảng viên STEM - SHTP Training Center
 * **Chuyên môn cốt lõi:** Industrial Robotics, Cyber-Physical Systems (CPS) & Trí tuệ Thích ứng.
-* **Email:** [Nhập địa chỉ email của bạn]
-* **LinkedIn:** [Nhập đường dẫn LinkedIn của bạn]
-* **GitHub Cá nhân:** [Nhập đường dẫn GitHub của bạn]
+* **Email:** haitran2118@gmail.com
+* **Facebook:** https://www.facebook.com/haitrannguyen89
+* **GitHub:** https://github.com/haitran2118
 
 > *"Đừng chỉ để lại một ngôi sao (Star) cho dự án này. Hãy để lại một dòng code, một ý tưởng, hoặc trở thành một Mentor để kiến tạo một thế hệ khai phóng tiếp theo!"*
 
