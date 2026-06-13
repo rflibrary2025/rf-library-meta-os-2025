@@ -39,4 +39,4 @@ Sự tương tác của 3 trụ cột H.E.I liên tục luân chuyển nguồn l
 7. **Năng lượng Xúc tác (Catalytic Energy) - [Phát sinh từ Process]:** Hệ thống **RF Points** (Tokenomics). Nó chuyển hóa nỗ lực vô hình thành điểm số hữu hình, tạo động lực liên tục cho sinh cảnh.
 8. **Năng lượng Tái tạo (Regenerative Energy) - [Phát sinh từ Process]:** Lớp năng lượng cao nhất. Thuật toán chốt chặn **84/16** tự động trích lọc và đóng băng tài nguyên, đảm bảo hệ thống luôn có đủ sức mạnh để tự nuôi sống chính mình ở chu kỳ tiếp theo mà không cần ngoại lực.
 
-> **Kết luận:** Mô hình H.E.I không mô tả một thư viện. Nó mô tả một hệ sinh thái sống, nơi Công nghệ (E) bảo vệ cấu trúc vật lý, Trí tuệ (I) tối ưu hóa dòng chảy tri thức, và Con người (H) kiến tạo nên ý nghĩa tồn tại.
+>Kết luận: **Mô hình H.E.I không mô tả một thư viện. Nó mô tả một hệ sinh thái sống, nơi Công nghệ (E) bảo vệ cấu trúc vật lý; Trí tuệ (I) tối ưu hóa dòng chảy tri thức; và Con người (H) kiến tạo nên ý nghĩa tồn tại.**

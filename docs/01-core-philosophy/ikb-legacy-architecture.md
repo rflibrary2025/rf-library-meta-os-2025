@@ -1,7 +1,7 @@
 # 🏛️ Intergenerational Knowledge Bank (IKB)
 ## Ngân hàng Tri thức và Trí tuệ Liên thế hệ
 
-> *"Tri thức giúp chúng ta hiểu thế giới. Trí tuệ giúp chúng ta sống trong thế giới đó. Và Di sản giúp chúng ta sống mãi cùng những thế hệ mai sau."*
+> ***"Tri thức giúp chúng ta hiểu thế giới. Trí tuệ giúp chúng ta sống trong thế giới đó. Và Di sản giúp chúng ta sống mãi cùng những thế hệ mai sau."***
 
 ---
 ## 🌍 Tầm nhìn & Sứ mệnh
@@ -70,11 +70,13 @@ Sự khác biệt cốt lõi của DIKW-L so với các hệ thống lưu trữ 
 3. **Collective Intelligence (Trí tuệ cộng đồng):** Sức mạnh tổng hòa. Bao gồm các dự án mã nguồn mở của học viên, sơ đồ tư duy tập thể, và văn hóa hỗ trợ lẫn nhau sinh ra từ hệ thống RF Points.
 
 ---
-🗄️ Mô hình Dữ liệu Trí tuệ (Wisdom Repository Data Model)
+
+## 🗄️ Mô hình Dữ liệu Trí tuệ (Wisdom Repository Data Model)
 
 Để hệ thống Local RAG có thể truy xuất và thấu hiểu "Trí tuệ", dữ liệu con người được chuẩn hóa thành các Data Schema (YAML):
 
 ---
+
 🧙‍♂️ Hồ sơ Trưởng lão & Giáo sư (Mentorship Schema)
 
 ```text
@@ -94,7 +96,8 @@ wisdom_notes:
   - "Di sản để lại: Hệ sinh thái tự vận hành không phụ thuộc vào cá nhân xuất chúng."
 ```
 ---
-🧬 Knowledge DNA (Học liệu Schema)
+
+## 🧬 Knowledge DNA (Học liệu Schema)
 Mỗi học liệu trong RF Library đều mang một "ADN tri thức" để AI Agent dễ dàng định tuyến người học:
 
 ```text
@@ -119,7 +122,8 @@ wisdom_embedded:
 ```
 
 ---
-🔄 Vòng Đời Tri Thức (The Knowledge Lifecycle)
+
+## 🔄 Vòng Đời Tri Thức (The Knowledge Lifecycle)
 Trái ngược với giáo dục nhồi nhét, vòng đời tri thức tại IKB là một chu trình khép kín và tiến hóa liên tục:
 
 ```text
@@ -137,7 +141,8 @@ Trái ngược với giáo dục nhồi nhét, vòng đời tri thức tại IKB
 ```
 
 ---
-🤖 Vai Trò Của Lõi AI (Adaptive Intelligence)
+
+## 🤖 Vai Trò Của Lõi AI (Adaptive Intelligence)
 
 Trong IKB, AI không phải là "người giải bài hộ". AI tuân thủ nguyên tắc Khai phóng thay vì Phụ thuộc và đóng vai trò:
 
@@ -150,7 +155,9 @@ Người Dẫn Đường Socrates: Dùng phương pháp gợi ý để ép ngư�
 Người Gác Cổng Di Sản: Từ chối phản hồi các câu lệnh phá hoại, bảo vệ tính toàn vẹn của tháp DIKW-L.
 
 ---
-📜 Tuyên Ngôn IKB
+
+## 📜 Tuyên Ngôn IKB
+
 Chúng tôi tin rằng:
 
 Tri thức là tài sản chung của nhân loại, không phải đặc quyền của số ít.
@@ -163,4 +170,4 @@ Mỗi cá nhân có trách nhiệm truyền lại nhiều hơn những gì mình
 
 Một dân tộc chỉ thực sự bền vững khi di sản tri thức và trí tuệ được bảo vệ và truyền thừa liên tục, như một ngọn lửa không bao giờ tắt.
 
-> *"Chúng ta không xây dựng một thư viện vật lý. Chúng ta đang kiến tạo ký ức, trí tuệ và hy vọng của các thế hệ tương lai."*
+> ***"Chúng ta không xây dựng một thư viện vật lý. Chúng ta đang kiến tạo ký ức, trí tuệ và hy vọng của các thế hệ tương lai."***
