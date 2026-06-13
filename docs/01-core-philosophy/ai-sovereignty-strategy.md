@@ -1,6 +1,6 @@
-# 🇻🇳 Chiến Lược Chủ Quyền AI: Lời Giải 0 Đồng Ngoại Tệ Cho Giáo Dục Khai Phóng
+# Chiến Lược Chủ Quyền AI: Lời Giải 0 Đồng Ngoại Tệ Cho Giáo Dục Khai Phóng
 
-> *"Nếu chúng ta dạy học sinh cách 'bấm nút để AI làm hộ', chúng ta đang đào tạo ra một thế hệ thụ động. Nhưng nếu chúng ta dạy các em cách 'Lãnh đạo AI, phản biện AI và dùng AI làm bệ phóng', chúng ta sẽ có một thế hệ nhân tài đưa quốc gia bứt phá mà không tốn một đồng ngoại tệ nào."*
+> ***"Nếu chúng ta dạy học sinh cách 'bấm nút để AI làm hộ', chúng ta đang đào tạo ra một thế hệ thụ động. Nhưng nếu chúng ta dạy các em cách 'Lãnh đạo AI, phản biện AI và dùng AI làm bệ phóng', chúng ta sẽ có một thế hệ nhân tài đưa quốc gia bứt phá mà không tốn một đồng ngoại tệ nào."***
 
 Áp dụng AI vào giáo dục để vừa nâng cao tư duy, kỹ năng cho học sinh, vừa bảo vệ dòng tiền quốc gia là một bài toán mang tính sinh tồn chiến lược. Thư viện RF khước từ tư duy "mua tài khoản Cloud/Big Tech cho từng học sinh". Bí quyết của sự tự chủ nằm ở việc tận dụng tối đa Di sản Mã nguồn mở (Open Source) kết hợp với hạ tầng vật lý phân tán và sự xoay trục trong phương pháp sư phạm.
 
@@ -38,4 +38,4 @@ Mật độ lớp học đông đúc khiến việc cá nhân hóa trở nên b�
 * **Sức mạnh Thực chứng từ Sinh viên/Kỹ sư:** Biến các đồ án tốt nghiệp, các bài Lab lập trình vi điều khiển, cơ điện tử thành mã nguồn nạp ngược lại vào hệ thống.
 * **Mentor là Người Huấn luyện (Human in the loop):** Các giảng viên, chuyên gia không bị thay thế. Họ trở thành những người tinh chỉnh thuật toán, đóng góp "Tri thức ẩn" (Tacit Knowledge), dạy cho hệ thống AI hiểu sâu hơn về tâm lý và bản sắc văn hóa của người học Việt Nam.
 
-> **Tuyên ngôn Hành động:** Chủ quyền công nghệ không bắt đầu từ việc xây những trung tâm dữ liệu khổng lồ. Nó bắt đầu từ việc làm chủ hoàn toàn luồng tri thức trên những thiết bị nhỏ bé nhất, bảo vệ phẩm giá người học và giữ lại những giá trị thặng dư ở ngay trên quê hương mình.
+> **Tuyên ngôn Hành động:** ***"Chủ quyền công nghệ không bắt đầu từ việc xây những trung tâm dữ liệu khổng lồ. Nó bắt đầu từ việc làm chủ hoàn toàn luồng tri thức trên những thiết bị nhỏ bé nhất, bảo vệ phẩm giá người học và giữ lại những giá trị thặng dư ở ngay trên quê hương mình."***
