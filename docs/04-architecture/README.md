@@ -1,47 +1,44 @@
-# 📘 Hướng Dẫn Định Tuyến Tài Liệu Kiến Trúc (Architecture Routing Guide)
+# 📘 Hướng Dẫn & Bản Đồ Kiến Trúc Vĩ Mô (Macro-Architecture & Routing Guide)
 
-> *"Sự rành mạch của tài liệu quyết định sự sống còn của một hệ thống phức tạp. Tại RFL Meta-OS, chúng ta phân định rạch ròi giữa Bản quy hoạch thành phố (Vĩ mô) và Bản vẽ thi công tòa nhà (Vi mô)."*
+> ***"Sự rành mạch của tài liệu quyết định sự sống còn của một hệ thống phức tạp. Tại RFL Meta-OS, chúng ta phân định rạch ròi giữa Bản quy hoạch thành phố (Vĩ mô) và Bản vẽ thi công tòa nhà (Vi mô)."***
 
-Tài liệu này hướng dẫn các Kỹ sư, Mentor và Người đóng góp (Contributors) vị trí chuẩn xác để lưu trữ các bản thiết kế kiến trúc, nhằm đảm bảo nguyên tắc **Kháng lỗi phân tán**: Các phân hệ (Submodules) phải có khả năng sinh tồn độc lập.
+Thư mục này là trung tâm điều phối toàn bộ **Kiến trúc Vĩ mô (Macro-Architecture)** của hệ thống Thư viện RF. Đây là nơi gác cổng, định hướng cấu trúc tích hợp giữa phần cứng, năng lượng, mạng lưới phân tán và luồng dữ liệu trước khi chúng được triển khai chi tiết ở biên (Submodules).
+
+---
+
+## 🗺️ Danh Mục Văn Kiện Kiến Trúc Hệ Thống
+
+Để nắm bắt toàn diện siêu cấu trúc Thực - Ảo (Cyber-Physical System) của RFL, các kỹ sư và điều phối viên cần đọc các văn kiện cốt lõi theo lộ trình logic dưới đây:
+
+1. **[Kiến Trúc Kỹ Thuật RFL OEA](oea-technical-architecture.md) (Open Edge AI Core):**
+   * *Nội dung:* Bản đồ thiết kế 3 lớp (Thiết bị Biên NPU 0.1A - Lõi suy luận Offline RAG/SLM - Giao diện nhẹ PWA) và cơ chế đồng bộ dữ liệu vật lý qua USB (Sneakernet).
+2. **[Kiến Trúc Kho Dữ Liệu Tri Thức Nền Tảng](knowledge-base-schema.md) (DIKW-L Schema):**
+   * *Nội dung:* Quy chuẩn ma trận ADN dữ liệu (Knowledge DNA Matrix), cấu trúc phân tách 4 tầng tài sản thông tin từ thô đến di sản, và giao thức đóng gói tri thức tuần hoàn.
 
 ---
 
 ## 🧭 Quy Tắc Tối Thượng: "Vĩ mô ở Gốc - Vi mô ở Biên"
 
-Trước khi tạo một tài liệu kiến trúc mới, hãy đặt câu hỏi: 
-**"Tài liệu này mô tả sự kết nối giữa các phân hệ (A kết nối B), hay mô tả cấu trúc bên trong của một phân hệ (Ruột của A)?"**
+Trước khi khởi tạo hoặc commit một tài liệu kiến trúc mới, bắt buộc phải tự vấn: 
+**"Tài liệu này mô tả sự kết nối giữa các phân hệ (A kết nối B), hay mô tả cấu trúc logic bên trong của một phân hệ (Ruột của A)?"**
 
-### 1. Nếu là "Sự kết nối" ➔ Lưu tại Thư mục Gốc (`docs/04-architecture/`)
-Đây là kho lưu trữ các **Tầm nhìn Vĩ mô (Macro-Architecture)**. Nó mô tả toàn cảnh cách hệ thống RFL giao tiếp với nhau.
-
-* **Đối tượng đọc:** Kiến trúc sư trưởng, Nhà quản lý, Đối tác nhượng quyền.
-* **Loại tài liệu được phép lưu tại đây:**
-    * **Kiến trúc Tổng thể:** Bản vẽ mặt bằng trạm container, vị trí vật lý của thiết bị.
-    * **Sơ đồ Tích hợp (Integration):** Cấp nguồn từ mạch năng lượng mặt trời (`submod-energy`) sang Mini-PC (`submod-intelligence`).
-    * **Cấu trúc Mạng (Network Topology):** Sơ đồ mạng LAN, luồng phát Wi-Fi nội bộ.
-* **Ví dụ thực tế:** `oea-technical-architecture.md` (Kiến trúc 3 lớp bao trùm toàn hệ thống).
+### 1. Nếu là "Sự kết nối" ➔ Lưu tại đây (`docs/04-architecture/`)
+Mô tả toàn cảnh cách các Trụ cột (Submodules) giao tiếp, tương tác vật lý hoặc trao đổi giao thức với nhau.
+* **Tài liệu hợp lệ:** Bản vẽ cơ khí mặt bằng khối container, sơ đồ mạng LAN nội bộ, kiến trúc điện mặt trời hòa lưới (Zero-Battery) cấp nguồn cho hệ thống tính toán biên.
 
 ### 2. Nếu là "Cấu trúc bên trong" ➔ Lưu tại Biên (`submod-[tên-phân-hệ]/docs/`)
-Đây là kho lưu trữ các **Bản vẽ Thi công Vi mô (Micro-Architecture)**. Nó mô tả chi tiết kỹ thuật cốt lõi. Nếu tách riêng Submodule này ra khỏi RFL, bộ tài liệu này vẫn đủ để hệ thống đó chạy độc lập.
-
-* **Đối tượng đọc:** Kỹ sư phần cứng, Kỹ sư phần mềm, Lập trình viên.
-* **Loại tài liệu được phép lưu tại đây:**
-    * **Sơ đồ Thuật toán & Mã nguồn:** Luồng hoạt động của API, cấu trúc Local RAG, kịch bản Python.
-    * **Cơ sở dữ liệu (Database Schema):** Cấu trúc bảng Vector DB, Metadata YAML.
-    * **Bản vẽ Phần cứng (Schematics):** File mạch in Altium, sơ đồ chân (Pinout) vi điều khiển.
-* **Ví dụ thực tế:** Cấu trúc kho dữ liệu DIKW-L phải nằm ở `submod-intelligence/docs/`.
+Mô tả chi tiết kỹ thuật chuyên biệt. Nếu tách riêng Submodule này ra khỏi dự án tổng, phân hệ đó vẫn phải đủ tài liệu để tự vận hành độc lập như một kho mã nguồn mở riêng lẻ.
+* **Tài liệu hợp lệ:** Sơ đồ chân vi điều khiển, bản vẽ mạch in Altium (Carrier Board), sơ đồ thuật toán Python (`persona_agent.py`), API endpoint cục bộ của FastAPI.
 
 ---
 
-## ⚖️ Bảng Đối Chiếu Nhanh (Quyết Định Lưu Trữ)
+## ⚖️ Bảng Đối Chiếu Nhanh Quyết Định Lưu Trữ
 
-Hãy dùng bảng này để ra quyết định nhanh khi chuẩn bị `git commit`:
-
-| Tính chất tài liệu | Vị trí lưu trữ chuẩn xác | Ví dụ cụ thể |
+| Loại tài liệu thiết kế | Vị trí lưu trữ chuẩn xác | Ghi chú kiểm soát |
 | :--- | :--- | :--- |
-| **Sơ đồ khối bao trùm ≥ 2 Trụ cột** | `docs/04-architecture/` | Sơ đồ luồng Giao thức 84/16 toàn trạm. |
-| **Cấu trúc thư mục mã nguồn** | `submod-*/docs/` | Giải thích file `persona_agent.py` làm gì. |
-| **Giao thức mạng, băng thông chung** | `docs/04-architecture/` | Băng thông và cơ chế cập nhật Sneakernet (USB). |
-| **Sơ đồ chân IC, Board mạch Altium** | `submod-*/docs/` | Thiết kế Carrier Board cho hệ xe tự hành. |
+| **Sơ đồ tích hợp liên phân hệ (≥ 2 Trụ cột)** | `docs/04-architecture/` | Ví dụ: Luồng đối soát Giao thức 84/16 toàn trạm. |
+| **Cấu trúc thư mục mã nguồn / File code** | `submod-*/docs/` | Ví dụ: Cơ chế bóc tách chunking của file RAG. |
+| **Giao thức mạng, bảo mật, đồng bộ chung** | `docs/04-architecture/` | Ví dụ: Quy trình nén và phân phối dữ liệu diện rộng. |
+| **Sơ đồ nguyên lý mạch in (Schematics)** | `submod-*/docs/` | Ví dụ: Layout Altium tối ưu viễn trắc cảm biến AMR. |
 
-> **⚠️ CẢNH BÁO:** Tuyệt đối không lưu các tài liệu code snippet, cấu trúc thư mục code cục bộ hay hướng dẫn gỡ lỗi phần mềm vào thư mục `docs/04-architecture/` của Root Repo. Hãy trả nó về đúng Submodule tương ứng.
+> **⚠️ CẢNH BÁO TỪ KIẾN TRÚC SƯ TRƯỞNG:** Tuyệt đối không lưu các đoạn mã mẫu (code snippets), tài liệu sửa lỗi phần mềm cục bộ hoặc hướng dẫn cài đặt thư viện vào thư mục này. Hãy trả tài liệu về đúng hộp kỹ thuật của Submodule tương ứng để bảo vệ tính đóng gói hệ thống.
