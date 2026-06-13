@@ -44,6 +44,8 @@ Chính danh của RFL được xác lập kiên định trên 3 chiều không g
    * RFL là một thực thể kiêu hãnh, tự chủ sinh tồn. Bằng cách áp dụng hằng số 84/16 (dùng 84% năng lực thương mại để tự nuôi sống, đóng băng 16% để vô điều kiện phục vụ cộng đồng), RFL trở thành một "động cơ vĩnh cửu" liên tục tạo ra Lợi tức Xã hội (Social ROI) xuyên thập kỷ.
 
 > **Chính danh tối thượng: ***"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."***
+> 
+> ![Tầm nhìn Di sản RFL - Kiến tạo hệ sinh thái ảnh hưởng tương đương Harvard](docs/images/rfl-harvard.png)
 
 ---
 
@@ -84,7 +86,7 @@ Thư viện RF bẻ gãy định kiến "phi lợi nhuận là đốt tiền tà
 
 ### 2. Mô hình Doanh thu (Giao thức 84/16)
 Thuật toán hệ thống tự động đối soát và phân bổ tài nguyên:
-* **84% (84-92)Khối Thương mại:** Khai thác hạ tầng vào các giờ hành chính để cung cấp khóa học chất lượng cao, đào tạo chứng chỉ công nghiệp (Skill Passport) cho học sinh/sinh viên/kỹ sư có khả năng chi trả.
+* **84% (84-92) Khối Thương mại:** Khai thác hạ tầng vào các giờ hành chính để cung cấp khóa học chất lượng cao, đào tạo chứng chỉ công nghiệp (Skill Passport) cho học sinh/sinh viên/kỹ sư có khả năng chi trả.
 * **16% (08-16) Khối Cộng đồng:** Toàn bộ lợi nhuận và tài nguyên dư thừa từ khối thương mại được "khóa cứng" và chuyển thẳng vào quỹ đạo duy trì hệ thống Thư viện mở, cung cấp học liệu và thiết bị miễn phí cho thanh thiếu niên có hoàn cảnh khó khăn.
 
 ### 3. Chuỗi Giá trị Đa chiều (Ecosystem ROI)
@@ -275,7 +277,7 @@ Hệ sinh thái **Thư viện RF** luôn chào đón sự đồng hành của c�
 
 ```bash
 # Clone Meta Repo cùng toàn bộ 4 trụ cột
-git clone --recursive [https://github.com/rflibrary/rf-library-meta-os.git](https://github.com/rflibrary/rf-library-meta-os.git)
+git clone --recursive https://github.com/haitran2118/rf-library-meta-os.git
 cd rf-library-meta-os
 
 # Khởi chạy Bản sao số (Digital Twin) và hệ thống giả lập
