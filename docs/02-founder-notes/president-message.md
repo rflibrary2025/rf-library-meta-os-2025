@@ -8,4 +8,4 @@
 >
 > — **RFL President / Kiến trúc sư trưởng**
 
-![8 Lớp Năng Lượng Cốt Lõi Của Thư Viện RF](../images/rfl-oea.png)
+![Lời Hiệu Triệu RFL President](../images/rfl-oea.png)
