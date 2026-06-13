@@ -1,5 +1,16 @@
 # 📚 RF-LIBRARY-META-OS
 
+> ⚠️ **TRẠNG THÁI DỰ ÁN: PHIÊN BẢN THỬ NGHIỆM (BETA) - CHƯA PHÁT HÀNH CHÍNH THỨC**
+> *Hệ điều hành Meta-OS hiện đang trong giai đoạn xây dựng kiến trúc lõi (Macro-Architecture) và thử nghiệm giao thức sinh tồn (Proof of Concept). Các phân hệ (Submodules) đang trong quá trình lắp ráp và cấu trúc có thể thay đổi liên tục trước khi đạt bản Release v1.0.0. Hiện tại chưa khuyến nghị triển khai vào môi trường thực tế (Production). Mọi đóng góp mã nguồn (Pull Requests) và ý tưởng kiến trúc ở giai đoạn này đều được chào đón!*
+
+---
+
+# 📚 RF-LIBRARY-META-OS
+
+> **"Freedom Library - Training For The Future!"**
+
+Được thành lập vào ngày 25/12/2020, Thư viện RF là một Hệ sinh thái Đào tạo Phi lợi nhuận vận hành dưới dạng một Meta-Repository...
+
 > **"Freedom Library - Training For The Future!"**
 
 Được thành lập vào ngày 25/12/2020, Thư viện RF là một Hệ sinh thái Đào tạo Phi lợi nhuận vận hành dưới dạng một Meta-Repository. Nơi đây không chỉ lưu trữ mã nguồn, mà còn chứa đựng khát vọng bẻ cong "tam giác giáo dục truyền thống" (chi phí – chất lượng – quy mô), tạo ra một môi trường học tập tự chủ, bền vững và nhân văn.
@@ -8,7 +19,7 @@ Triết lý tối thượng của chúng tôi: **“Cho ham muốn câu cá ch�
 
 **RF-LIBRARY-META-OS** là kho lưu trữ tổng (Meta-Repository) điều phối toàn bộ hệ thống phần cứng, trí tuệ nhân tạo và quy trình vận hành của Thư viện Thông minh RF. 
 
-> "Mọi hệ thống đều chết khi mất khả năng kiến tạo, hấp thụ hoặc tái tạo năng lượng. RF Library là một thực thể sống."
+> **"Mọi hệ thống đều chết khi mất khả năng kiến tạo, hấp thụ hoặc tái tạo năng lượng. RF Library là một thực thể sống."**
 
 ---
 
@@ -27,7 +38,7 @@ Thư viện RF ra đời như một phòng tuyến tri thức và công nghệ n
 
 ## 🏷️ Chính Danh Hệ Thống (The True Identity)
 
-> *"Danh không chính, thì ngôn không thuận; ngôn không thuận, thì việc không thành."* — Khổng Tử.
+> **"Danh không chính, thì ngôn không thuận; ngôn không thuận, thì việc không thành."** — Khổng Tử.
 
 Nếu không định nghĩa chính xác RF Library là gì, mọi dòng code, mọi bo mạch cơ điện tử hay mọi thuật toán đối soát đều dễ dàng trở nên vô nghĩa hoặc bị bóp méo bởi thời gian. Thư viện RF (RFL) không phải là một "thư viện" truyền thống nơi xếp sách chờ người đến đọc, cũng không phải một "dự án từ thiện" chờ đợi sự ban phát. 
 
@@ -43,15 +54,15 @@ Chính danh của RFL được xác lập kiên định trên 3 chiều không g
    * **Định danh:** Doanh nghiệp Xã hội Công nghệ cao vận hành bằng Giao thức 84/16.
    * RFL là một thực thể kiêu hãnh, tự chủ sinh tồn. Bằng cách áp dụng hằng số 84/16 (dùng 84% năng lực thương mại để tự nuôi sống, đóng băng 16% để vô điều kiện phục vụ cộng đồng), RFL trở thành một "động cơ vĩnh cửu" liên tục tạo ra Lợi tức Xã hội (Social ROI) xuyên thập kỷ.
 
-> **Chính danh tối thượng: ***"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."***
-> 
-> ![Tầm nhìn Di sản RFL - Kiến tạo hệ sinh thái ảnh hưởng tương đương Harvard](docs/images/rfl-harvard.png)
+> **📌 Chính danh tối thượng:** ***"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."***
+
+![Tầm nhìn Di sản RFL - Kiến tạo hệ sinh thái ảnh hưởng tương đương Harvard](docs/images/rfl-harvard.png)
 
 ---
 
 ## 🧭 Triết Lý Hệ Thống
 Hệ thống này không chỉ là các khối container kim loại và vi mạch. Nó được vận hành dựa trên **Mô hình H.E.I**:
-*   **Humanity (Con người):** Trung tâm của hệ thống, vận hành bằng sự tự chủ và nghệ thuật không nổi giận.
+*   **Humanity (Con người):** Trung tâm của hệ thống, vận hành bằng sự tự chủ và nghệ thuật không nổi giận.V
 *   **Engineering (Công nghệ):** Hạ tầng vật lý tối giản, an toàn và bền bỉ.
 *   **Intelligence (Trí tuệ):** Trí tuệ thích ứng (Adaptive Intelligence) giúp hệ thống tự tối ưu và tiến hóa.
 
@@ -173,7 +184,7 @@ Công nghệ phải là đòn bẩy, không phải gánh nặng. Mọi thiết k
 * Tổng chi phí sở hữu (TCO) thấp trong toàn bộ vòng đời.
 * Giảm thiểu chi phí bảo trì và vận hành, tận dụng tối đa tài nguyên hiện có.
 * Tránh phụ thuộc vào các thành phần phức tạp nếu có giải pháp đơn giản hơn đạt cùng mục tiêu.
-> Nguyên tắc quyết định: **Giải pháp đơn giản nhất có thể vận hành bền vững luôn được ưu tiên.**
+> **Nguyên tắc quyết định:** ***"Giải pháp đơn giản nhất có thể vận hành bền vững luôn được ưu tiên."***
 
 **2. Cơ điện tử An toàn (Safe Mechatronics)**
 
@@ -181,7 +192,7 @@ Tự động hóa phải luôn đi kèm khả năng kiểm soát. Đối với m
 * Phải có cơ chế dừng khẩn cấp (Emergency Stop) và khả năng vận hành thủ công (Manual Override). 
 * Không triển khai tự động hóa hoàn toàn nếu chưa được kiểm chứng đầy đủ. Việc phát triển tự hành (Autonomous) chỉ được áp dụng trên các nền tảng động cơ điện; các hệ thống động cơ xăng bắt buộc phải duy trì kiểm soát thủ công (qua cáp truyền).
 * Phải có trạng thái an toàn khi lỗi (Fail Safe State).
-> Nguyên tắc quyết định: **Không có an toàn thì không có tự động hóa.**
+> **Nguyên tắc quyết định:** ***"Không có an toàn thì không có tự động hóa."***
 
 **3. Lõi Đạo Đức AI (AI Ethical Core)**
 
@@ -189,26 +200,26 @@ AI tồn tại để hỗ trợ con người, không thay thế phẩm giá con 
 * Tôn trọng quyền tự quyết của người dùng, minh bạch về nguồn tri thức và giới hạn hiểu biết.
 * Khuyến khích tư duy phản biện, tránh thao túng cảm xúc hoặc hành vi.
 * KHÔNG ĐƯỢC: Cố ý tạo thông tin sai lệch, gây phụ thuộc tâm lý, phân biệt đối xử, hoặc ưu tiên lợi ích hệ thống hơn lợi ích con người.
-> Nguyên tắc quyết định: **AI phải phục vụ sự khai phóng con người.**
+> **Nguyên tắc quyết định:** ***"AI phải phục vụ sự khai phóng con người."***
 
 **4. Giao thức Sinh tồn (The 84/16 Law)**
 
 Mọi nguồn lực hữu hạn phải được phân bổ có trách nhiệm thông qua thuật toán đối soát tự động, loại bỏ hoàn toàn sự can thiệp cảm tính. Hệ thống duy trì hằng số tỷ lệ cứng:
 * **84% (84-92)** ngân sách/tài nguyên tập trung cho vận hành, phát triển thương mại và tái tạo hạ tầng.
 * **16% (08-16%)** nguồn lực được đóng băng và bảo vệ tuyệt đối làm quỹ dự phòng cho sứ mệnh cộng đồng phi lợi nhuận.
-> Nguyên tắc quyết định: **Không hy sinh tương lai cộng đồng cho lợi ích ngắn hạn. Định luật RF là người gác cổng cuối cùng.**
+> **Nguyên tắc quyết định:** ***"Không hy sinh tương lai cộng đồng cho lợi ích ngắn hạn. Định luật RF là người gác cổng cuối cùng."***
 
 **5. Kháng lỗi Phân tán (Decentralized Resilience)**
 
 Không được tồn tại điểm lỗi duy nhất (Single Point of Failure). Mọi kiến trúc phải hướng tới:
 * Offline-first và khả năng vận hành cục bộ.
 * Dự phòng dữ liệu và khả năng phục hồi sau sự cố.
-> Nguyên tắc quyết định: **Hệ thống phải tiếp tục phục vụ ngay cả khi kết nối bị mất.**
+> **Nguyên tắc quyết định:** ***"Hệ thống phải tiếp tục phục vụ ngay cả khi kết nối bị mất."***
 
 **6. Khóa Kế thừa Tri thức (ADR Mandate)**
 
 Tri thức là tài sản lâu dài của cộng đồng. Mọi thay đổi cốt lõi (như thiết kế robot-PLC giao tiếp song song hay thay đổi kiến trúc RAG) phải được giải trình bằng ADR (Architecture Decision Record) bao gồm: Vấn đề là gì? Các phương án đã cân nhắc? Vì sao chọn phương án hiện tại? Hệ quả dài hạn là gì?
-> Nguyên tắc quyết định: **Không ADR, không Merge.**
+> **Nguyên tắc quyết định:** ***"Không ADR, không Merge."***
 
 **7. Bảo vệ Bản sắc Văn hóa (Cultural Identity Mandate)**
 
@@ -216,27 +227,27 @@ Ngôn ngữ là phương tiện bảo tồn và truyền thừa tri thức. Do �
 * Toàn bộ tài liệu nội bộ, ghi chú mã nguồn (comments) và lịch sử commit sử dụng tiếng Việt làm ngôn ngữ gốc.
 * Các API, biến, giao thức và tài liệu công khai có thể song ngữ.
 * ADR và tài liệu vận hành phải có khả năng tiếp cận dễ dàng với thế hệ kỹ sư trẻ Việt Nam.
-> Nguyên tắc quyết định: **Hội nhập toàn cầu nhưng không đánh mất nền tảng tư duy bản địa.**
+> **Nguyên tắc quyết định:** ***"Hội nhập toàn cầu nhưng không đánh mất nền tảng tư duy bản địa."***
 
 **8. Thiết kế Vị Nhân & Vị Sinh (Human-and-Bio-Centric Design)**
 
 Công nghệ chỉ thành công khi đồng thời tạo giá trị cho: Con người, Cộng đồng, và Tự nhiên.
 * Mọi giải pháp phải hạn chế: Rác thải điện tử, tiêu hao tài nguyên không cần thiết, cô lập con người khỏi đời sống thực.
-> Nguyên tắc quyết định: **Không đánh đổi con người và môi trường để lấy hiệu quả ngắn hạn.**
+> **Nguyên tắc quyết định:** ***"Không đánh đổi con người và môi trường để lấy hiệu quả ngắn hạn."***
 
 **9. Chủ quyền Tri thức & Dữ liệu (Knowledge and Data Sovereignty)**
 
 Người học là chủ sở hữu dữ liệu của chính mình. Hệ thống phải:
 * Cho phép xuất và di chuyển dữ liệu (Learning Flow, Open Badges).
 * Hạn chế khóa người dùng vào nền tảng, ưu tiên tiêu chuẩn mở khi khả thi.
-> Nguyên tắc quyết định: **Dữ liệu phục vụ con người, không phải ngược lại.**
+> **Nguyên tắc quyết định:** ***"Dữ liệu phục vụ con người, không phải ngược lại."***
 
 **10. Khai phóng thay vì Phụ thuộc (Empowerment over Dependency)**
 
 Công nghệ chỉ thành công khi làm tăng năng lực tự chủ và sáng tạo của con người.
 * Mục tiêu cuối cùng của công nghệ là làm con người mạnh hơn. Hệ thống phải khuyến khích tự học, sáng tạo, chia sẻ tri thức và năng lực giải quyết vấn đề thực tế. 
 * Mọi tính năng phải được đánh giá dựa trên câu hỏi: *Sau khi sử dụng hệ thống, người dùng có trở nên tự chủ hơn không?* Nếu câu trả lời là không, tính năng đó bị phủ quyết.
-> Nguyên tắc quyết định: **"Thành công lớn nhất của hệ thống là khi người dùng không còn phụ thuộc vào nó."**
+> **Nguyên tắc quyết định:** ***"Thành công lớn nhất của hệ thống là khi người dùng không còn phụ thuộc vào nó."***
 
 ![10 Nguyên Tắc Vận Hành Lõi](docs/images/10-core-directives.png)
 
@@ -250,13 +261,13 @@ Thư viện RF không sử dụng các giấy phép mở ngây thơ (như MIT ha
 * 🔧 **Thiết Kế Cơ Điện Tử & Hạ Tầng (`submod-engineering`):** Áp dụng **[CERN-OHL-S v2.0]**. Là phiên bản GPL dành riêng cho phần cứng. Mọi cải tiến về bản vẽ mạch in (Edge Nodes) hoặc thiết kế khung gầm robot tự hành (AMR) phái sinh từ dự án này bắt buộc phải được chia sẻ lại với cùng mức độ tự do.
 * 📖 **Triết Lý, Lõi Lý Trí & Tài Liệu (`docs/`):** Áp dụng **[CC BY-SA 4.0]**. Bất kỳ ai trích dẫn **"Mô hình H.E.I"**, **"Định luật RF"** hoặc sử dụng tài liệu học thuật đều phải ghi rõ nguồn gốc tác giả và phát hành phái sinh dưới cùng giấy phép này.
 
-> *Luật chơi rất rõ ràng: **Bạn có quyền lấy tri thức của chúng tôi để kiếm tiền ở khối 84% của bạn, nhưng bắt buộc bạn phải trả lại sự tiến hóa tri thức đó để chúng tôi tiếp tục nuôi dưỡng khối 16% của cộng đồng.***
+> **Luật chơi rất rõ ràng:** ***"Bạn có quyền lấy tri thức của chúng tôi để kiếm tiền ở khối 84% của bạn, nhưng bắt buộc bạn phải trả lại sự tiến hóa tri thức đó để chúng tôi tiếp tục nuôi dưỡng khối 16% của cộng đồng."***
 
 ---
 
 ## 📬 Liên Hệ & Tham Gia Mạng Lưới (Contact & Mentorship)
 
-Hệ sinh thái **Thư viện RF** luôn chào đón sự đồng hành của các kỹ sư, chuyên gia Tự động hóa, AI và các tổ chức tâm huyết với sự nghiệp giáo dục công nghệ cao. Nếu bạn muốn trở thành một phần của hệ thống (Mentor, Chấp sự hỗ trợ) hoặc đề xuất hợp tác tài trợ hạ tầng:
+**Hệ sinh thái Thư viện RF** luôn chào đón sự đồng hành của các kỹ sư, chuyên gia Tự động hóa, AI và các tổ chức tâm huyết với sự nghiệp giáo dục công nghệ cao. Nếu bạn muốn trở thành một phần của hệ thống (Trưởng lão, Giáo sư - Mentor, Chấp sự hỗ trợ) hoặc đề xuất hợp tác tài trợ hạ tầng:
 
 * **Trưởng lão quản trị / Kiến trúc sư trưởng:** Trần Nguyên Hải (RAUR)
 * **Đơn vị công tác / Đào tạo:** Giảng viên STEM - SHTP Training Center
@@ -265,21 +276,20 @@ Hệ sinh thái **Thư viện RF** luôn chào đón sự đồng hành của c�
 * **Facebook:** https://www.facebook.com/haitrannguyen89
 * **GitHub:** https://github.com/haitran2118
 
-> *"Đừng chỉ để lại một ngôi sao (Star) cho dự án này. Hãy để lại một dòng code, một ý tưởng, hoặc trở thành một Mentor để kiến tạo một thế hệ khai phóng tiếp theo!"*
+> ***"Đừng chỉ để lại một ngôi sao (Star) cho dự án này. Hãy để lại một dòng code, một ý tưởng, hoặc trở thành một Mentor để kiến tạo một thế hệ khai phóng tiếp theo!"***
 
 ![Hệ điều hành Đổi mới Thư viện RF](docs/images/innovation-os.png)
 
 ---
 
-## 🚀 Hướng Dẫn Khởi Tạo Hệ Sinh Thái
+## 🚀 Hướng Dẫn Khởi Tạo Hệ Sinh Thái (Dành cho Beta Testers & Developers)
 
-Để kéo toàn bộ siêu kiến trúc hệ điều hành này về máy tính cục bộ, bạn cần sử dụng cờ `--recursive` để đồng bộ hóa cả các Submodules:
+Để kéo toàn bộ siêu kiến trúc hệ điều hành này về máy tính cục bộ để thử nghiệm, bạn cần sử dụng cờ `--recursive` để đồng bộ hóa cả phần lõi và 4 trụ cột (Submodules):
 
 ```bash
-# Clone Meta Repo cùng toàn bộ 4 trụ cột
-git clone --recursive https://github.com/haitran2118/rf-library-meta-os.git
+# Clone Meta Repo (Phiên bản Beta) cùng toàn bộ 4 trụ cột từ tổ chức chính thức
+git clone --recursive [https://github.com/rflibrary/rf-library-meta-os.git](https://github.com/rflibrary/rf-library-meta-os.git)
 cd rf-library-meta-os
 
 # Khởi chạy Bản sao số (Digital Twin) và hệ thống giả lập
 docker-compose up -d --build
-```
