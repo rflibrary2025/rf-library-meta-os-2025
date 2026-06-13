@@ -127,28 +127,29 @@ RF-LIBRARY-META-OS/
 │
 ├── 📂 docs/                               # ❤️ TRÁI TIM HỆ THỐNG (Lõi Lý Trí & Tư Tưởng)
 │   ├── 📂 01-core-philosophy/             # 🟢 Cấp "nguồn sống": Mô hình H.E.I & 8 Lớp năng lượng
-│   ├── 📂 02-founder-notes/               # 🟢 Bộ lọc đạo đức: Nghệ thuật không nổi giận
-│   ├── 📂 03-business-model/              # 🟢 GIAO THỨC DÒNG TIỀN: Kế hoạch kinh doanh & Tác động xã hội
-│   └── 📂 adrs/                           # 🟢 Lưu vết quyết định (Lý do chọn điện hòa lưới, v.v.)
+│   ├── 📂 02-founder-notes/               # 🟢 Bộ lọc đạo đức: Khế ước Mentor, Phản biện Thế hệ phân lô
+│   ├── 📂 03-business-model/              # 🟢 GIAO THỨC DÒNG TIỀN: Lợi tức hệ sinh thái & Dự toán
+│   ├── 📂 04-architecture/                # 🟢 BẢN ĐỒ VĨ MÔ: Kiến trúc OEA 3 lớp & Lõi tri thức DIKW-L
+│   ├── 📂 adrs/                           # 🟢 LƯU VẾT QUYẾT ĐỊNH: Lý do đằng sau các thiết kế lõi (VD: Zero-Battery, 84/16)
+│   └── 📂 images/                         # 🟢 TÀI SẢN TRỰC QUAN: Sơ đồ hệ thống, kiến trúc mạng, ảnh minh họa
 │
 ├── 📂 submod-humanity/                    # 🧑 TRỤ CỘT 1: CON NGƯỜI (Thực thi 'H' - Humanity)
 │   ├── 📂 mentor-network/                 # 🟢 Tạo ra: [NL Con Người] & [NL Cộng Đồng]
-│   └── 📂 user-experience/                # 🟢 Khuếch đại: [NL Ý Nghĩa] qua giao diện điềm tĩnh
+│   └── 📂 user-experience/                # 🟢 Khuếch đại: [NL Ý Nghĩa] qua giao diện điềm tĩnh (PWA)
 │
 ├── 📂 submod-process/                     # ⚙️ TRỤ CỘT 2: QUY TRÌNH (Thuật toán Sinh tồn)
 │   ├── 📂 tokenomics-rf-points/           # 🟢 Tạo ra: [NL Xúc Tác] qua hệ thống tính điểm tự động
 │   └── 📂 84-16-allocation/               # 🟢 Nuôi dưỡng: [NL Tái Tạo] qua đối soát tài nguyên (Giao thức 84/16)
 │
 ├── 📂 submod-engineering/                 # 🔧 TRỤ CỘT 3: CÔNG NGHỆ (Thực thi 'E' - Engineering)
-│   ├── 📂 infrastructure/                 # 🟢 Tạo ra: [NL Hạ Tầng] (Vận hành tối giản)
-│   │   ├── 📂 solar-grid-tied/            # 🟢 Trạm điện mặt trời hòa lưới (Loại bỏ pin lưu trữ)
-│   │   └── 📂 amr-robotics/               # 🟢 Khung gầm cơ khí cáp kéo & Robot điện tự hành
-│   └── 📂 edge-nodes/                     # 🟢 Phần cứng tương tác thực tế (ESP32, Node-RED)
+│   ├── 📂 infrastructure/                 # 🟢 Trạm điện mặt trời hòa lưới (Zero-Battery)
+│   ├── 📂 edge-nodes/                     # 🟢 Hạ tầng IoT & Mini-PC (Đo đạc kiểm chứng chuẩn 0.1A)
+│   └── 📂 robotics-automation/            # 🟢 Điều khiển: Nền tảng xe xăng (cáp tay), xe điện (tự hành), và giao thức Handshake song song Robot-PLC
 │
-├── 📂 submod-intelligence/                # 🧠 TRỤ CỘT 4: DỮ LIỆU (Thực thi 'I' - Intelligence)
-│   ├── 📂 data-systems/                   # 🟢 Tạo ra: [NL Dữ Liệu] từ luồng RFID & Telemetry
-│   ├── 📂 cloud-knowledge/                # 🟢 Khuếch đại: [NL Tri Thức] (Hệ thống RAG cục bộ)
-│   └── 📂 adaptive-intelligence/          # 🟢 ĐIỂM NHẤN: Trí Tuệ Thích Ứng (Tự học & tối ưu)
+├── 📂 submod-intelligence/                # 🧠 TRỤ CỘT 4: TRÍ TUỆ (Thực thi 'I' - Intelligence)
+│   ├── 📂 knowledge_assets/               # 🟢 Khuếch đại: [NL Tri Thức] (Tháp DIKW-L, 18 bài Lab & Đồng bộ USB)
+│   ├── 📂 edge-inference/                 # 🟢 Tạo ra: [NL Dữ Liệu] Động cơ SLM chạy nội bộ (LiteRT)
+│   └── 📂 adaptive-intelligence/          # 🟢 ĐIỂM NHẤN: Trí Tuệ Thích Ứng (Tự học & Socratic)
 │       └── 📄 persona_agent.py            # 🟢 AI tự học, vòng ngược lại lấy "Trái tim" làm nhân cách
 │
 ├── 📄 .gitmodules                         # Sợi dây liên kết 4 cánh tay (Trụ cột) vào hệ thống
