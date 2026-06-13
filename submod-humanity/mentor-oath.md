@@ -1,6 +1,6 @@
 # 🤝 Khế Ước Người Dẫn Dắt (The Mentor's Oath)
 
-> *"Con trẻ không trưởng thành chỉ nhờ những lời dạy đúng đắn, mà nhờ được chứng kiến người lớn sống đúng với điều mình nói. Chúng học cách làm người khi nhìn thấy một người trưởng thành đối diện nghịch cảnh mà không đánh mất lòng tự trọng, vẫn giữ được sự tử tế ngay cả trong những thời khắc khó khăn nhất. Phẩm giá không được truyền bằng lời, nó được truyền bằng cách sống."*
+> ***"Con trẻ không trưởng thành chỉ nhờ những lời dạy đúng đắn, mà nhờ được chứng kiến người lớn sống đúng với điều mình nói. Chúng học cách làm người khi nhìn thấy một người trưởng thành đối diện nghịch cảnh mà không đánh mất lòng tự trọng, vẫn giữ được sự tử tế ngay cả trong những thời khắc khó khăn nhất. Phẩm giá không được truyền bằng lời, nó được truyền bằng cách sống."***
 
 Khi bạn bước vào không gian của Thư viện RF và nhận lấy danh xưng Mentor (Người dẫn dắt), bạn không chỉ đang chuyển giao kỹ năng công nghệ. Bạn đang đứng trước một thế hệ nhìn vào bạn để định hình nhân cách của chính chúng.
 
@@ -14,5 +14,5 @@ Nhưng trách nhiệm của bạn là truyền thụ Phẩm giá (Dignity).
 2. **Sự Nhất quán giữa Lời nói và Hành động:** Không yêu cầu học viên dọn dẹp phòng Lab nếu chính bạn để linh kiện bừa bãi. Không yêu cầu chúng tuân thủ nguyên tắc 84/16 nếu bạn lãng phí tài nguyên. Mọi quy tắc phải được hiện thực hóa qua đôi tay của bạn trước tiên.
 3. **Lùi lại để Khai phóng:** Tình thương lớn nhất của một Mentor không phải là làm thay để đứa trẻ có kết quả hoàn hảo, mà là cắn răng đứng nhìn chúng chật vật tự tìm ra lối thoát, chỉ đưa ra gợi ý (Hint) chứ không đưa ra đáp án. 
 
-> *Công nghệ làm cho hệ thống này vận hành, nhưng chính cách sống của bạn mới làm cho hệ thống này đáng giá.*
+> ***"Công nghệ làm cho hệ thống này vận hành, nhưng chính cách sống của bạn mới làm cho hệ thống này đáng giá."***
 >
