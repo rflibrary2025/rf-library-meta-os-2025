@@ -1,0 +1,21 @@
+# Bỏ qua các file log và nháp cá nhân
+structure_log.txt
+*.log
+*.tmp
+
+# Bỏ qua các file rác do hệ điều hành tự sinh ra
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Bỏ qua các thư mục cache của Python (Phân hệ Intelligence)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Bỏ qua các thư mục biên dịch nhúng (Phân hệ Engineering - nếu dùng PlatformIO/Arduino)
+.pio/
+.vscode/
+build/
