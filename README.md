@@ -43,7 +43,7 @@ Chính danh của RFL được xác lập kiên định trên 3 chiều không g
    * **Định danh:** Doanh nghiệp Xã hội Công nghệ cao vận hành bằng Giao thức 84/16.
    * RFL là một thực thể kiêu hãnh, tự chủ sinh tồn. Bằng cách áp dụng hằng số 84/16 (dùng 84% năng lực thương mại để tự nuôi sống, đóng băng 16% để vô điều kiện phục vụ cộng đồng), RFL trở thành một "động cơ vĩnh cửu" liên tục tạo ra Lợi tức Xã hội (Social ROI) xuyên thập kỷ.
 
-> **Chính danh tối thượng:** *"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."*
+> **Chính danh tối thượng: ***"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."***
 
 ---
 
@@ -53,12 +53,16 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 *   **Engineering (Công nghệ):** Hạ tầng vật lý tối giản, an toàn và bền bỉ.
 *   **Intelligence (Trí tuệ):** Trí tuệ thích ứng (Adaptive Intelligence) giúp hệ thống tự tối ưu và tiến hóa.
 
-> 📖 **Đọc thêm các Văn kiện Cốt lõi (Sách Trắng):**
+> > 📖 **Đọc thêm các Văn kiện Cốt lõi (Sách Trắng):**
 > * [Sách trắng & Tuyên ngôn tổng quan](docs/00-white-paper/rf-library-white-paper.pdf)
+> * [Lời Hiệu Triệu: Ranh Giới Của Sự Khai Phóng](docs/02-founder-notes/president-message.md)
 > * [Tuyên Ngôn Mô Hình H.E.I](docs/01-core-philosophy/hei-model-manifesto.md)
 > * [Kiến trúc 8 Lớp Năng Lượng](docs/01-core-philosophy/8-core-energies.md)
 > * [Tuyên Ngôn IKB (Lời Thề Truyền Thừa)](docs/01-core-philosophy/ikb-manifesto.md)
 > * [Ngân Hàng Tri Thức Liên Thế Hệ (IKB) & Tháp DIKW-L](docs/01-core-philosophy/ikb-legacy-architecture.md)
+> * [Từ "Mở Tri Thức" Đến "Mở Trí Tuệ" (MIT OCW vs RFL OEA)](docs/01-core-philosophy/open-knowledge-to-open-intelligence.md)
+> * [Chiến Lược Chủ Quyền AI (Zero-OPEX & Fact-Checking)](docs/01-core-philosophy/ai-sovereignty-strategy.md)
+> * [Cuộc Cách Mạng Hòa Bình: Giải Pháp Của RFL Trước Kỷ Nguyên AI](docs/01-core-philosophy/the-peaceful-revolution.md)
 > * [Di Sản Mã Nguồn Mở: Lịch Sử Linux](docs/01-core-philosophy/open-source-heritage.md)
 > * [Hệ Miễn Dịch Đạo Đức & Quy Tắc Sinh Tồn](docs/02-founder-notes/ethical-immune-system.md)
 > * [Định Luật RF & Lợi Tức Hệ Sinh Thái (Social ROI)](docs/03-business-model/social-roi-impact.md)
