@@ -7,6 +7,17 @@ Chào mừng bạn đến với kho lưu trữ tri thức cốt lõi của RFL M
 * **📂 [adrs/](adrs/):** Kiến trúc Hồ sơ Quyết định (Architecture Decision Records). Nơi lưu vết các thay đổi kỹ thuật quan trọng của toàn hệ thống.
 * **📂 [manuals/]:** Tài liệu hướng dẫn chi tiết dành cho các Mentor và kỹ sư vận hành các trạm biên (đang phát triển).
 
+## 📂 Cấu Trúc Tài Liệu
+```text
+docs/
+├── adrs/                   # Hồ sơ Quyết định Kiến trúc (ADRs)
+│   ├── 0001-...md
+│   └── 0002-...md
+├── manuals/                # Cẩm nang vận hành (Hardware, Pedagogy, Process)
+├── RFL_STRATEGIC_VISION.md # "Hiến pháp" & Giao thức đồng thuận
+└── README.md               # Tài liệu này
+```
+
 ---
 
 ## ⚖️ Giao Thức Đồng Thuận
