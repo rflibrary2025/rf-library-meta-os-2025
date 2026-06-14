@@ -5,12 +5,7 @@
 
 ---
 
-# 📚 RF-LIBRARY-META-OS
-
-> **"Freedom Library - Training For The Future!"**
-
-Được thành lập vào ngày 25/12/2020, Thư viện RF là một Hệ sinh thái Đào tạo Phi lợi nhuận vận hành dưới dạng một Meta-Repository...
-
+## 📚 RF-LIBRARY-META-OS
 > **"Freedom Library - Training For The Future!"**
 
 Được thành lập vào ngày 25/12/2020, Thư viện RF là một Hệ sinh thái Đào tạo Phi lợi nhuận vận hành dưới dạng một Meta-Repository. Nơi đây không chỉ lưu trữ mã nguồn, mà còn chứa đựng khát vọng bẻ cong "tam giác giáo dục truyền thống" (chi phí – chất lượng – quy mô), tạo ra một môi trường học tập tự chủ, bền vững và nhân văn.
