@@ -57,7 +57,7 @@ Chính danh của RFL được xác lập kiên định trên 3 chiều không g
 
 ## 🧭 Triết Lý Hệ Thống
 Hệ thống này không chỉ là các khối container kim loại và vi mạch. Nó được vận hành dựa trên **Mô hình H.E.I**:
-*   **Humanity (Con người):** Trung tâm của hệ thống, vận hành bằng sự tự chủ và nghệ thuật không nổi giận.V
+*   **Humanity (Con người):** Trung tâm của hệ thống, vận hành bằng sự tự chủ và nghệ thuật không nổi giận.
 *   **Engineering (Công nghệ):** Hạ tầng vật lý tối giản, an toàn và bền bỉ.
 *   **Intelligence (Trí tuệ):** Trí tuệ thích ứng (Adaptive Intelligence) giúp hệ thống tự tối ưu và tiến hóa.
 
@@ -83,7 +83,7 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 
 Thư viện RF bẻ gãy định kiến "phi lợi nhuận là đốt tiền tài trợ". Chúng tôi vận hành như một Doanh nghiệp Xã hội công nghệ cao, ứng dụng **Giao thức Sinh tồn 84/16** để tự chủ tài chính:
 
-> **📌 Định luật RF (RF Library Law):** Giao thức 84/16 không sinh ra để tối ưu hóa lợi nhuận tài chính đơn thuần; nó vận hành như một quy luật lãi kép xã hội, nơi công nghệ tự động lùi lại để nhường chỗ cho sự tiến hóa của tri thức. Định luật Moore dự đoán giới hạn của phần cứng máy tính, còn "Định luật RF" sẽ kiến tạo sự khai phóng vô hạn của  con người trong chu kỳ hàng thập kỷ.
+> **📌 Định luật RF (RF Library Law):** Giao thức 84/16 không sinh ra để tối ưu hóa lợi nhuận tài chính đơn thuần; nó vận hành như một quy luật lãi kép xã hội, nơi công nghệ tự động lùi lại để nhường chỗ cho sự tiến hóa của tri thức. Định luật Moore dự đoán giới hạn của phần cứng máy tính, còn "Định luật RF" sẽ kiến tạo sự khai phóng vô hạn của con người trong chu kỳ hàng thập kỷ.
 
 ### 1. Chi phí Đầu tư & Vận hành (CAPEX & OPEX Tối Giản)
 * **Phần cứng tự chủ:** Sử dụng module cơ khí tái chế, bo mạch vi điều khiển (ESP32) và thiết bị viễn trắc nội bộ giúp giảm 70% chi phí đầu tư ban đầu so với việc mua thiết bị công nghiệp nhập khẩu.
@@ -165,6 +165,14 @@ RF-LIBRARY-META-OS/
 └── 📄 README.md                           # Tuyên ngôn tổng quan hiển thị trên Github
 
 ```
+
+---
+
+## 📖 Hiến Pháp Kỹ Thuật & Kiến Trúc Lõi
+Trước khi đóng góp mã nguồn hay triển khai lắp đặt trạm vật lý, mọi thành viên cộng đồng và kỹ sư bắt buộc phải nắm vững hệ quy chiếu cốt lõi của dự án (bao gồm mô hình DIKW-L, giao thức 84/16, kiến trúc Song Não, và chiến lược năng lượng mặt trời hòa lưới tại biên).
+
+👉 **[ĐỌC BẢN KIẾN TRÚC TỔNG THỂ VÀ QUẢN TRỊ TRI THỨC TẠI ĐÂY](docs/RFL_META_OS_ARCHITECTURE.md)**
+
 ---
 
 ## ⚠️ 10 Nguyên Tắc Vận Hành Lõi (Core Directives)
