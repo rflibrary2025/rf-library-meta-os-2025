@@ -2,7 +2,7 @@
 
 > ***"Nếu chúng ta dạy học sinh cách 'bấm nút để AI làm hộ', chúng ta đang đào tạo ra một thế hệ thụ động. Nhưng nếu chúng ta dạy các em cách 'Lãnh đạo AI, phản biện AI và dùng AI làm bệ phóng', chúng ta sẽ có một thế hệ nhân tài đưa quốc gia bứt phá mà không tốn một đồng ngoại tệ nào."***
 
-Áp dụng AI vào giáo dục để vừa nâng cao tư duy, kỹ năng cho học sinh, vừa bảo vệ dòng tiền quốc gia là một bài toán mang tính sinh tồn chiến lược. Thư viện RF khước từ tư duy "mua tài khoản Cloud/Big Tech cho từng học sinh". Bí quyết của sự tự chủ nằm ở việc tận dụng tối đa Di sản Mã nguồn mở (Open Source) kết hợp với hạ tầng vật lý phân tán và sự xoay trục trong phương pháp sư phạm.
+Áp dụng AI vào giáo dục để vừa nâng cao tư duy, kỹ năng cho học sinh, vừa bảo vệ dòng tiền quốc gia là một bài toán mang tính sinh tồn chiến lược. Thư viện RF khước từ tư duy "mua tài khoản Cloud/Big Tech cho từng học sinh". Bí quyết của sự tự chủ nằm ở việc tận dụng tối đa Di sản Mã nguồn mở (Open Source) kết hợp với Hạ tầng vật lý phân tán và sự xoay trục trong Phương pháp sư phạm.
 
 Dưới đây là mô hình 4 bước kiến tạo hệ sinh thái AI giáo dục nội địa hoàn toàn tự chủ:
 
@@ -10,12 +10,12 @@ Dưới đây là mô hình 4 bước kiến tạo hệ sinh thái AI giáo dụ
 
 ## 1. Hạ Tầng Tự Chủ: Mô Hình AI "Cài Đặt Tại Chỗ" (On-Premise / Edge AI)
 
-Thay vì trả phí thuê bao hàng tháng cho các máy chủ nước ngoài, hệ thống sử dụng các mô hình mã nguồn mở tối tân (như Llama, Gemma, Qwen) và lượng tử hóa chúng để chạy trực tiếp trên các Edge Nodes cục bộ.
+Thay vì trả phí thuê bao hàng tháng cho các máy chủ nước ngoài, hệ thống sử dụng các mô hình mã nguồn mở tối tân (như Llama, Gemma, Qwen) và lượng tử hóa chúng để chạy trực tiếp trên các Edge Nodes cục bộ (Edge AI Local).
 
 * **Cơ chế vận hành:** Các mô hình này được "Việt hóa" bởi kỹ sư nội địa, nạp trực tiếp tài liệu, giáo trình chuẩn và vận hành Offline-first trên phần cứng nhúng tiêu thụ điện năng cực thấp.
 * **Lợi ích cốt lõi:**
   * **Chủ quyền Dữ liệu:** Toàn bộ lịch sử học tập, viễn trắc của học sinh được bảo mật tuyệt đối trong mạng nội bộ.
-  * **Zero-OPEX:** Không tốn ngoại tệ để duy trì hàm lượng chất xám lõi.
+  * **Zero-OPEX:** Không tốn ngoại tệ để duy trì hàm lượng "chất xám lõi".
 
 ## 2. Phương Pháp Sư Phạm: Từ "Hỏi Đáp" Sang "Săn Lùng Ảo Ảnh" (Fact-Checking)
 
