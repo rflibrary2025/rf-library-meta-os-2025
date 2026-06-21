@@ -1,6 +1,6 @@
 # 🛡️ Hệ Miễn Dịch Đạo Đức & Quy Tắc Sinh Tồn (Ethical Immune System)
 
-> *"Hệ thống không phán xét tốc độ của bạn, nhưng nó sẽ phản ứng với thái độ của bạn. Khai phóng vô hạn không đồng nghĩa với dung túng vô điều kiện. Mọi hệ sinh thái trường tồn đều phải có một hệ miễn dịch."*
+> ***"Hệ thống không phán xét tốc độ của bạn, nhưng nó sẽ phản ứng với thái độ của bạn. Khai phóng vô hạn không đồng nghĩa với dung túng vô điều kiện. Mọi hệ sinh thái trường tồn đều phải có một hệ miễn dịch."***
 
 Tài liệu này định nghĩa cách hệ sinh thái Thư viện RF (Meta-OS) phản ứng với các rào cản từ con người, đồng thời làm rõ quyền hạn và trách nhiệm của từng mắt xích trong mạng lưới. Trả lời cho câu hỏi cốt lõi: **"Tại sao sự khai phóng vô hạn lại cần một kỷ luật thép?"**
 
