@@ -1,8 +1,8 @@
 # ADR 0001: Sử dụng Architecture Decision Record để lưu vết thay đổi
 
-**Trạng thái:** Được chấp nhận (Accepted)
-**Ngày:** 2026-06-14
-**Người đề xuất:** Trần Nguyên Hải
+* **Trạng thái:** Được chấp nhận (Accepted)
+* **Ngày:** 2026-06-14
+* **Người đề xuất:** Trần Nguyên Hải
 
 ## 1. Bối cảnh (Context)
 Hệ thống RFL Meta-OS đang ở giai đoạn phát triển Beta. Với cấu trúc gồm 4 trụ cột (Engineering, Humanity, Intelligence, Process) và bản chất phi tập trung, chúng ta cần một cơ chế lưu trữ lịch sử ra quyết định để tránh việc "quên" lý do tại sao một kỹ thuật được chọn hoặc một cấu trúc được thiết lập.
