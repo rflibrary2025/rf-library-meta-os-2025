@@ -1,5 +1,6 @@
 # Bỏ qua các file log và nháp cá nhân
 structure_log.txt
+output_gemini_log.txt
 *.log
 *.tmp
 
