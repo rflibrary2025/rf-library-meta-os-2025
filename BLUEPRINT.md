@@ -1,7 +1,6 @@
-# 🏗️ RFL META-OS: TECHNICAL BLUEPRINT 
-*(Bản Thiết Kế Kỹ Thuật Tổng Thể & Hướng Dẫn Triển Khai)*
+# 🏗️ RFL META-OS: TECHNICAL BLUEPRINT (REFINED v3.0)
 
-**Ánh xạ tài liệu:** Tệp này đóng vai trò là xương sống kiến trúc, mọi mục con bên trong sẽ trỏ link trực tiếp đến các tệp CAD, Code, Configuration nằm trong 4 phân hệ Submodule tương ứng của Repository.
+**Ánh xạ tài liệu:** Tệp này đóng vai trò là xương sống kiến trúc, mọi mục con bên trong trỏ link trực tiếp đến các tệp CAD, Code, Configuration nằm trong 4 phân hệ Submodule tương ứng của Repository.
 
 ![RFL Technical Blueprint](docs/images/technical-blueprint-cover.png)
 
@@ -20,56 +19,71 @@
   * **Sơ đồ đấu nối phân tách:** Mạch AC 220V (Động lực) và DC 24V/5V (Điều khiển).
   * **Vị trí lắp đặt:** Thiết bị đóng cắt (CB, Contactor, RCBO) và khối nguồn Meanwell công nghiệp.
 
-## 2. LỚP MẠNG & VIỄN TRẮC IOT (Ánh xạ: `/submod-engineering/edge-nodes/`)
-*Mô tả mạch máu truyền thông nội bộ và hệ thống thu thập dữ liệu biên.*
+---
+
+## 2. LỚP MẠNG, IOT & ROBOTICS (Ánh xạ: `/submod-engineering/edge-nodes/` & `/robotics-automation/`)
+*Mô tả mạch máu truyền thông nội bộ, hệ thống viễn trắc và cơ cấu an toàn cơ điện tử.*
 
 * **2.1. Kiến trúc Mạng Local (Network Topology):**
-  * **Sơ đồ phân chia VLAN nội bộ:** VLAN 10 (IoT/Sensors), VLAN 20 (Camera/AI), VLAN 30 (Học viên/PC). Không phụ thuộc Internet ngoài.
+  * **Sơ đồ phân chia VLAN nội bộ:** VLAN 10 (IoT/Sensors), VLAN 20 (Camera/AI), VLAN 30 (Học viên/PC). Vận hành Offline-First 100%.
   * **Cấu hình IP:** Quy hoạch IP tĩnh và dải DHCP cho các Node vật lý.
 * **2.2. Ma trận Cảm biến & Cơ cấu chấp hành (Sensors & Actuators):**
   * **Sơ đồ đi dây viễn thông:** Chuẩn giao tiếp RS485/Modbus RTU cho Power Meter và cảm biến môi trường.
-  * **Bản vẽ mạch in & Pinout:** PCB Layout và sơ đồ chân cho khối điều khiển cửa ESP32 + RFID.
+  * **Bản vẽ mạch in & Pinout:** PCB Layout và sơ đồ chân cho khối điều khiển cửa ESP32 + RFID (`container/iot/esp32_door_01`).
 * **2.3. Tiền xử lý Nhiễu tại Biên (Edge Pre-processing):**
-  * **Thuật toán lọc nhiễu tín hiệu:** Xử lý Analog/Modbus (ví dụ: Công thức tính toán và code C++ trên ESP32 để ép nhiễu dòng 1.25A ảo về dòng tĩnh 0.10A thực tế).
+  * **Thuật toán lọc nhiễu tín hiệu:** Code C++ trên ESP32 ép nhiễu dòng 1.25A ảo về dòng tĩnh 0.10A thực tế chuẩn viễn trắc.
+* **2.4. Quy Chuẩn Tự Động Hóa & Robot (Safe Mechatronics):**
+  * **Phân định điều khiển xe:** Động cơ xăng bắt buộc duy trì điều khiển thủ công qua cáp truyền; phát triển tự hành (Autonomous) chỉ áp dụng trên nền tảng động cơ điện.
+  * **Giao thức Handshake:** Sơ đồ bắt tay tín hiệu song song giữa PLC S7-1200 và cánh tay Robot công nghiệp (Nachi & Mitsubishi).
+
+---
 
 ## 3. LỚP HẠ TẦNG EDGE AI & DỮ LIỆU (Ánh xạ: `/submod-intelligence/`)
-*Cấu trúc triển khai "Bộ não" điện toán ngay tại trạm.*
+*Cấu trúc triển khai "Bộ não" điện toán ngay tại trạm theo chuẩn RESOURCE_PROFILE `edge16`.*
 
 * **3.1. Cấu hình Phần cứng Edge Node (Compute Specs):**
-  * **Thông số máy chủ cục bộ (Bare-metal):** Yêu cầu CPU, GPU VRAM, và IOPS của ổ cứng NVMe.
+  * **Bare-metal Mini PC:** CPU 8-core, 16GB RAM, NVMe SSD (Áp dụng Structured Logging RAM-buffer chống mòn ổ cứng).
 * **3.2. Kiến trúc Pipeline Local RAG:**
-  * **Vector Database:** Schema thiết kế và script khởi tạo Milvus/Qdrant qua Docker.
-  * **Document Ingestion:** Script Python tự động phân tách (chunking) và nhúng (embedding) các tệp PDF giáo trình nội địa vào Vector DB.
+  * **Vector Database:** **LanceDB** (Cấu hình bộ nhớ tối đa 2.5GB RAM).
+  * **Reranker Service:** TEI Reranker (Giới hạn 1.5GB RAM).
+  * **Document Ingestion:** Script Python phân tách (chunking) và nhúng (embedding) giáo trình nội địa vào LanceDB.
 * **3.3. Triển khai Small Language Models (SLMs):**
-  * **Tệp cấu hình:** `docker-compose.yml` để khởi chạy Ollama hoặc vLLM.
-  * **Thông số Quantization:** Áp dụng chuẩn GGUF 4-bit cho Llama/Gemma để tối ưu hóa việc ăn RAM của hệ thống.
+  * **Model chỉ định:** **Qwen2.5-7B** qua Ollama (Cấu hình giới hạn 5.0GB RAM).
+  * **Tham số bắt buộc:** Bắt buộc thiết lập `OLLAMA_KEEP_ALIVE=1m` trong Docker Compose để dọn dẹp RAM lập tức sau inference.
+
+---
 
 ## 4. LỚP ĐIỀU PHỐI VÀ TỰ ĐỘNG HÓA (Ánh xạ: `/submod-process/`)
-*Cách thức các service giao tiếp và tạo ra kịch bản không người lái (Zero-Manpower).*
+*Cách thức các service giao tiếp và tạo ra kịch bản vận hành không người lái (Zero-Manpower).*
 
-* **4.1. Meta-OS Core Architecture:**
-  * **Sơ đồ giao tiếp API:** Luồng tín hiệu từ phần cứng (ESP32) -> MQTT Broker -> Node-RED -> Home Assistant.
+* **4.1. Meta-OS Core Architecture & MQTT Contract:**
+  * **Sơ đồ API Handshake:** Tín hiệu từ ESP32 $\rightarrow$ MQTT Broker $\rightarrow$ Node-RED $\rightarrow$ Home Assistant.
+  * **JSON Payload Schema:** Chuẩn hóa theo contract `{"node_id": "...", "timestamp": "...", "status": "...", "payload": {...}}`.
 * **4.2. Sơ đồ Khối Logic Tự động hóa (Node-RED Flows):**
-  * **Kịch bản 1 (Access Control):** Cấp quyền RFID -> Gửi JSON Payload -> Kích hoạt Rơ-le số 1-12.
-  * **Kịch bản 2 (Failsafe Nhiệt độ):** Check thông số Temp > 35°C -> Kích hoạt Script Shutdown an toàn cho Edge AI -> Ngắt CB tổng.
-* **4.3. Quản trị Container & Cập nhật từ xa (OTA & MLOps):**
-  * **Tự động hóa:** Script pull image mới từ Local Git Registry khi có bản cập nhật hệ điều hành.
+  * **Kịch bản 1 (Access Control):** Quẹt thẻ RFID $\rightarrow$ Validate JSON Payload $\rightarrow$ Kích hoạt Rơ-le mở cửa.
+  * **Kịch bản 2 (Failsafe Nhiệt độ):** Temp > 35°C $\rightarrow$ Kích hoạt Script Shutdown an toàn cho Edge AI $\rightarrow$ Ngắt CB tổng.
+* **4.3. Quản trị Container & Cập nhật Lai (Hybrid Sync - ADR 0002):**
+  * **Đồng bộ Offline/Online:** Kịch bản đồng bộ dữ liệu qua USB/Sneakernet khi đứt mạng và tự động sync lên Local Registry khi có kết nối.
 
-## 5. LỚP ĐỘNG CƠ SƯ PHẠM (Ánh xạ: `/submod-intelligence/adaptive-intelligence/`)
-*Mã hóa phương pháp giáo dục thành các tham số hệ thống.*
+---
 
-* **5.1. Kiến trúc Cấu hình System Prompt:**
-  * **Nhân cách AI:** Cấu trúc thư mục chứa tệp `.txt` hoặc `.json` định nghĩa persona.
-  * **Tham số (Parameters):** Quy định mức độ Temperature/Top-P để AI vừa logic vừa tạo ra các "lỗi có chủ đích" (Socratic Fault-Injection).
-* **5.2. API Handshaking:**
-  * **Cấu trúc luồng gọi:** Client PC của học viên -> Hệ thống RAG -> LLM Engine với System Prompt đính kèm.
+## 5. LỚP ĐỘNG CƠ SƯ PHẠM SOCRATIC (Ánh xạ: `/submod-humanity/pedagogy/` & `/submod-intelligence/adaptive-intelligence/`)
+*Mã hóa phương pháp giáo dục Socratic và triết lý H.E.I thành các tham số hệ thống.*
+
+* **5.1. Khung Nhận Thức Socratic (HUMANITY-PEDAGOGY-001):**
+  * Tích hợp Thang nhận thức 6 cấp độ (Doxa $\rightarrow$ Maieutics) làm bộ lọc đánh giá đệ tử.
+* **5.2. Cấu hình Agent Persona (`persona_agent.py`):**
+  * **Nhân cách AI:** Khởi tạo System Prompt lấy tư tưởng Founder Notes làm gốc.
+  * **Socratic Fault-Injection:** Quy định mức Temperature/Top-P để AI chủ động tạo ra các "lỗi biên có chủ đích" kích thích tư duy phản biện.
+
+---
 
 ## 6. LỚP DỮ LIỆU TÀI CHÍNH & MINH BẠCH (Ánh xạ: `/submod-process/84-16-allocation/`)
-*Thiết kế luồng dữ liệu tự động cho Giao thức 84/16.*
+*Thiết kế luồng dữ liệu tự động cho Giao thức Sinh tồn 84/16.*
 
-* **6.1. Kiến trúc Tracking Viễn trắc Tài chính:**
-  * **Luồng trích xuất dữ liệu:** Node-RED thu thập thời gian Check-in/Check-out của thẻ RFID (Khối Thương mại) -> Nhân với đơn giá (5.000đ/10.000đ) -> Xuất ra file `.csv` cục bộ.
-* **6.2. Tích hợp Public Ledger Automation:**
-  * **Script Cronjob:** Tự động ẩn danh hóa dữ liệu (xóa UserID, chỉ giữ số tiền và số giờ) -> Commit file `.csv` lên kho lưu trữ cục bộ của phân hệ `84-16-allocation` hoặc đẩy qua API lên Google Sheets để cộng đồng giám sát.
-  
+* **6.1. Tracking Viễn trắc Tài chính:**
+  * **Thuật toán phân bổ:** Node-RED thu thập thời gian quẹt thẻ RFID $\rightarrow$ Tính toán công suất/giờ $\rightarrow$ Phân bổ 84% khối thương mại / 16% khối cộng đồng.
+* **6.2. Public Ledger Automation:**
+  * **Script Cronjob:** Tự động ẩn danh hóa dữ liệu (xóa UserID, giữ lại số tiền và giờ) $\rightarrow$ Commit file `.csv` minh bạch lên repository cục bộ để cộng đồng giám sát.
+
 ![RFL Technical Blueprint](docs/images/rfl-technical-blueprint.png)

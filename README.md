@@ -1,6 +1,7 @@
 # 📚 RF-LIBRARY-META-OS
 
 > ⚠️ **TRẠNG THÁI DỰ ÁN: PHIÊN BẢN THỬ NGHIỆM (BETA) - CHƯA PHÁT HÀNH CHÍNH THỨC**
+> 
 > *Hệ điều hành Meta-OS hiện đang trong giai đoạn xây dựng kiến trúc lõi (Macro-Architecture) và thử nghiệm giao thức sinh tồn (Proof of Concept). Các phân hệ (Submodules) đang trong quá trình lắp ráp và cấu trúc có thể thay đổi liên tục trước khi đạt bản Release v1.0.0. Hiện tại chưa khuyến nghị triển khai vào môi trường thực tế (Production). Mọi đóng góp mã nguồn (Pull Requests) và ý tưởng kiến trúc ở giai đoạn này đều được chào đón!*
 
 ---
@@ -81,8 +82,6 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 
 ---
 
----
-
 ## 💼 Bài Toán Đầu Tư & Tác Động Xã Hội (Investment & Social Impact)
 
 Thư viện RF bẻ gãy định kiến "phi lợi nhuận là đốt tiền tài trợ". Chúng tôi vận hành như một Doanh nghiệp Xã hội công nghệ cao, ứng dụng **Giao thức Sinh tồn 84/16** để tự chủ tài chính:
@@ -156,7 +155,7 @@ RF-LIBRARY-META-OS/
 ├── 📂 submod-engineering/                 # 🔧 TRỤ CỘT 3: CÔNG NGHỆ (Thực thi 'E' - Engineering)
 │   ├── 📂 infrastructure/                 # 🟢 Trạm điện mặt trời hòa lưới (Zero-Battery)
 │   ├── 📂 edge-nodes/                     # 🟢 Hạ tầng IoT & Mini-PC (Đo đạc kiểm chứng chuẩn 0.1A)
-│   └── 📂 robotics-automation/            # 🟢 Điều khiển: Nền tảng xe xăng (cáp tay), xe điện (tự hành), và giao thức Handshake song song Robot-PLC
+│   └── 📂 robotics-automation/            # 🟢 Điều khiển: Nền tảng xe xăng (cáp tay), xe điện (tự hành), và giao thức Handshake song song
 │
 ├── 📂 submod-intelligence/                # 🧠 TRỤ CỘT 4: TRÍ TUỆ (Thực thi 'I' - Intelligence)
 │   ├── 📂 knowledge_assets/               # 🟢 Khuếch đại: [NL Tri Thức] (Tháp DIKW-L, 18 bài Lab & Đồng bộ USB)
