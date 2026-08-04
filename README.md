@@ -49,21 +49,23 @@ Chính danh của RFL được xác lập kiên định trên 3 chiều không g
    * **Định danh:** Doanh nghiệp Xã hội Công nghệ cao vận hành bằng Giao thức 84/16.
    * RFL là một thực thể kiêu hãnh, tự chủ sinh tồn. Bằng cách áp dụng hằng số 84/16 (dùng 84% năng lực thương mại để tự nuôi sống, đóng băng 16% để vô điều kiện phục vụ cộng đồng), RFL trở thành một "động cơ vĩnh cửu" liên tục tạo ra Lợi tức Xã hội (Social ROI) xuyên thập kỷ.
 
-> **📌 Chính danh tối thượng:** ***"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."***
+> **📌 Chính danh tối thượng:** ***"RFL là một hệ điều hành khai phóng tri thức, mượn hình hài của công nghệ Cơ điện tử và AI để kiến tạo, bảo vệ và truyền thừa di sản trí tuệ liên thế hệ, vận hành độc lập vì sự sinh tồn của cộng đồng."***
 
 ![Tầm nhìn Di sản RFL - Kiến tạo hệ sinh thái ảnh hưởng tương đương Harvard](docs/images/rfl-harvard.png)
 
 ---
 
 ## 🧭 Triết Lý Hệ Thống
-Hệ thống này không chỉ là các khối container kim loại và vi mạch. Nó được vận hành dựa trên **Mô hình H.E.I**:
+Hệ thống này không chỉ là các khối container kim loại và vi mạch. Nó được vận hành dựa trên **Mô hình Giáo dục H.E.I**, tập trung nghiên cứu chuyên sâu nhằm khai phóng năng lực tự chủ của thế hệ trẻ:
 *   **Humanity (Con người):** Trung tâm của hệ thống, vận hành bằng sự tự chủ và nghệ thuật không nổi giận.
-*   **Engineering (Công nghệ):** Hạ tầng vật lý tối giản, an toàn và bền bỉ.
-*   **Intelligence (Trí tuệ):** Trí tuệ thích ứng (Adaptive Intelligence) giúp hệ thống tự tối ưu và tiến hóa.
+*   **Engineering (Công nghệ):** Hạ tầng vật lý tối giản, an toàn, đáng tin cậy và bền bỉ.
+*   **Intelligence (Trí tuệ):** Lõi trí tuệ nhân văn phục vụ kiến tạo, bảo tồn và truyền thừa di sản trí tuệ liên thế hệ thông qua cấu trúc tháp DIKW-L.
 
-> > 📖 **Đọc thêm các Văn kiện Cốt lõi (Sách Trắng):**
+📖 **Đọc thêm các Văn kiện Cốt lõi (Sách Trắng):**
 > * [Sách trắng & Tuyên ngôn tổng quan](docs/00-white-paper/rf-library-white-paper.pdf)
 > * [Lời Hiệu Triệu: Ranh Giới Của Sự Khai Phóng](docs/02-founder-notes/president-message.md)
+> * [Sự Đánh Đổi & Bản Chất Của Tự Do Tài Chính](docs/02-founder-notes/on-financial-freedom-and-time.md)
+> * [Thư Gửi Các Học Trò Của Tương Lai](docs/02-founder-notes/letter-to-future-disciples.md)
 > * [Tuyên Ngôn Mô Hình H.E.I](docs/01-core-philosophy/hei-model-manifesto.md)
 > * [Kiến trúc 8 Lớp Năng Lượng](docs/01-core-philosophy/8-core-energies.md)
 > * [Tuyên Ngôn IKB (Lời Thề Truyền Thừa)](docs/01-core-philosophy/ikb-manifesto.md)
@@ -76,6 +78,8 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 > * [Định Luật RF & Lợi Tức Hệ Sinh Thái (Social ROI)](docs/03-business-model/social-roi-impact.md)
 > * [Bảng Dự Toán Khung CAPEX & OPEX](docs/03-business-model/capex-opex-estimation.md)
 > * [Lời Bạt: Những Đốm Lửa Khai Phóng](docs/01-core-philosophy/epilogue.md)
+
+---
 
 ---
 
