@@ -63,22 +63,35 @@ Hệ thống này không chỉ là các khối container kim loại và vi mạc
 *   **Intelligence (Trí tuệ):** Lõi trí tuệ nhân văn phục vụ kiến tạo, bảo tồn và truyền thừa di sản trí tuệ liên thế hệ thông qua cấu trúc tháp DIKW-L.
 
 📖 **Đọc thêm các Văn kiện Cốt lõi (Sách Trắng):**
-> * [Sách trắng & Tuyên ngôn tổng quan](docs/00-white-paper/rf-library-white-paper.pdf)
-> * [Lời Hiệu Triệu: Ranh Giới Của Sự Khai Phóng](docs/02-founder-notes/president-message.md)
-> * [Sự Đánh Đổi & Bản Chất Của Tự Do Tài Chính](docs/02-founder-notes/on-financial-freedom-and-time.md)
-> * [Thư Gửi Các Học Trò Của Tương Lai](docs/02-founder-notes/letter-to-future-disciples.md)
-> * [Tuyên Ngôn Mô Hình H.E.I](docs/01-core-philosophy/hei-model-manifesto.md)
-> * [Kiến trúc 8 Lớp Năng Lượng](docs/01-core-philosophy/8-core-energies.md)
-> * [Tuyên Ngôn IKB (Lời Thề Truyền Thừa)](docs/01-core-philosophy/ikb-manifesto.md)
-> * [Ngân Hàng Tri Thức Liên Thế Hệ (IKB) & Tháp DIKW-L](docs/01-core-philosophy/ikb-legacy-architecture.md)
-> * [Từ "Mở Tri Thức" Đến "Mở Trí Tuệ" (MIT OCW vs RFL OEA)](docs/01-core-philosophy/open-knowledge-to-open-intelligence.md)
-> * [Chiến Lược Chủ Quyền AI (Zero-OPEX & Fact-Checking)](docs/01-core-philosophy/ai-sovereignty-strategy.md)
-> * [Cuộc Cách Mạng Hòa Bình: Giải Pháp Của RFL Trước Kỷ Nguyên AI](docs/01-core-philosophy/the-peaceful-revolution.md)
-> * [Di Sản Mã Nguồn Mở: Lịch Sử Linux](docs/01-core-philosophy/open-source-heritage.md)
-> * [Hệ Miễn Dịch Đạo Đức & Quy Tắc Sinh Tồn](docs/02-founder-notes/ethical-immune-system.md)
-> * [Định Luật RF & Lợi Tức Hệ Sinh Thái (Social ROI)](docs/03-business-model/social-roi-impact.md)
-> * [Bảng Dự Toán Khung CAPEX & OPEX](docs/03-business-model/capex-opex-estimation.md)
-> * [Lời Bạt: Những Đốm Lửa Khai Phóng](docs/01-core-philosophy/epilogue.md)
+>
+> **1. Khởi Nguyên & Tuyên Ngôn Tổng Quan**
+> * 1.1. [Sách trắng & Tuyên ngôn tổng quan](docs/00-white-paper/rf-library-white-paper.pdf)
+> * 1.2. [Lời Hiệu Triệu: Ranh Giới Của Sự Khai Phóng](docs/02-founder-notes/president-message.md)
+>
+> **2. Nền Tảng Triết Học & Giáo Dục Bản Thể**
+> * 2.1. [Tuyên Ngôn Mô Hình H.E.I](docs/01-core-philosophy/hei-model-manifesto.md)
+> * 2.2. [Triết Lý Giáo Dục: Tự Học Suốt Đời & Học Qua Trải Nghiệm](docs/01-core-philosophy/educational-philosophy.md)
+> * 2.3. [Kiến trúc 8 Lớp Năng Lượng](docs/01-core-philosophy/8-core-energies.md)
+>
+> **3. Chủ Quyền Tri Thức & Công Nghệ**
+> * 3.1. [Tuyên Ngôn IKB (Lời Thề Truyền Thừa)](docs/01-core-philosophy/ikb-manifesto.md)
+> * 3.2. [Ngân Hàng Tri Thức Liên Thế Hệ (IKB) & Tháp DIKW-L](docs/01-core-philosophy/ikb-legacy-architecture.md)
+> * 3.3. [Từ "Mở Tri Thức" Đến "Mở Trí Tuệ" (MIT OCW vs RFL OEA)](docs/01-core-philosophy/open-knowledge-to-open-intelligence.md)
+> * 3.4. [Chiến Lược Chủ Quyền AI (Zero-OPEX & Fact-Checking)](docs/01-core-philosophy/ai-sovereignty-strategy.md)
+> * 3.5. [Cuộc Cách Mạng Hòa Bình: Giải Pháp Của RFL Trước Kỷ Nguyên AI](docs/01-core-philosophy/the-peaceful-revolution.md)
+> * 3.6. [Di Sản Mã Nguồn Mở: Lịch Sử Linux](docs/01-core-philosophy/open-source-heritage.md)
+>
+> **4. Đạo Đức Vận Hành & Tâm Thư Sáng Lập**
+> * 4.1. [Hệ Miễn Dịch Đạo Đức & Quy Tắc Sinh Tồn](docs/02-founder-notes/ethical-immune-system.md)
+> * 4.2. [Thư Gửi Các Học Trò Của Tương Lai](docs/02-founder-notes/letter-to-future-disciples.md)
+> * 4.3. [Sự Đánh Đổi & Bản Chất Của Tự Do Tài Chính](docs/02-founder-notes/on-financial-freedom-and-time.md)
+>
+> **5. Giao Thức Kinh Tế Tự Chủ (84/16 Protocol)**
+> * 5.1. [Định Luật RF & Lợi Tức Hệ Sinh Thái (Social ROI)](docs/03-business-model/social-roi-impact.md)
+> * 5.2. [Bảng Dự Toán Khung CAPEX & OPEX](docs/03-business-model/capex-opex-estimation.md)
+>
+> **6. Lời Kết**
+> * 6.1. [Lời Bạt: Những Đốm Lửa Khai Phóng](docs/01-core-philosophy/epilogue.md)
 
 ---
 
