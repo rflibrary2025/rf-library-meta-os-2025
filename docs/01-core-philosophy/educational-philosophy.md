@@ -4,7 +4,12 @@ document_id: "PHILOSOPHY-EDU-001"
 part_of: "RF-LIBRARY-META-OS (Docs Core)"
 status: "Approved & Canonical"
 created_date: 2026-09-06
-
+Tags:
+  - "philosophy"
+  - "education"
+  - "experiential-learning"
+  - "unlearning"
+  - "humanity"
 ---
 
 # 🌿 TRIẾT LÝ GIÁO DỤC CỦA THƯ VIỆN RF
